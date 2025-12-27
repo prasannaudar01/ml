@@ -1,0 +1,3585 @@
+place,day,slot,crowd_level
+Nasik Road Railway Station,Monday,00-03,Low
+Nasik Road Railway Station,Monday,03-06,Moderate
+Nasik Road Railway Station,Monday,06-09,Moderate
+Nasik Road Railway Station,Monday,09-12,Low
+Nasik Road Railway Station,Monday,12-15,Very Low
+Nasik Road Railway Station,Monday,15-18,Low
+Nasik Road Railway Station,Monday,18-21,High
+Nasik Road Railway Station,Monday,21-24,Moderate
+Nasik Road Railway Station,Tuesday,00-03,Low
+Nasik Road Railway Station,Tuesday,03-06,Moderate
+Nasik Road Railway Station,Tuesday,06-09,Moderate
+Nasik Road Railway Station,Tuesday,09-12,Low
+Nasik Road Railway Station,Tuesday,12-15,Very Low
+Nasik Road Railway Station,Tuesday,15-18,Low
+Nasik Road Railway Station,Tuesday,18-21,High
+Nasik Road Railway Station,Tuesday,21-24,Moderate
+Nasik Road Railway Station,Wednesday,00-03,Low
+Nasik Road Railway Station,Wednesday,03-06,Moderate
+Nasik Road Railway Station,Wednesday,06-09,High
+Nasik Road Railway Station,Wednesday,09-12,Low
+Nasik Road Railway Station,Wednesday,12-15,Very Low
+Nasik Road Railway Station,Wednesday,15-18,Low
+Nasik Road Railway Station,Wednesday,18-21,High
+Nasik Road Railway Station,Wednesday,21-24,Moderate
+Nasik Road Railway Station,Thursday,00-03,Low
+Nasik Road Railway Station,Thursday,03-06,Moderate
+Nasik Road Railway Station,Thursday,06-09,Moderate
+Nasik Road Railway Station,Thursday,09-12,Low
+Nasik Road Railway Station,Thursday,12-15,Very Low
+Nasik Road Railway Station,Thursday,15-18,Low
+Nasik Road Railway Station,Thursday,18-21,High
+Nasik Road Railway Station,Thursday,21-24,Moderate
+Nasik Road Railway Station,Friday,00-03,Low
+Nasik Road Railway Station,Friday,03-06,Moderate
+Nasik Road Railway Station,Friday,06-09,Moderate
+Nasik Road Railway Station,Friday,09-12,Low
+Nasik Road Railway Station,Friday,12-15,Very Low
+Nasik Road Railway Station,Friday,15-18,Moderate
+Nasik Road Railway Station,Friday,18-21,High
+Nasik Road Railway Station,Friday,21-24,High
+Nasik Road Railway Station,Saturday,00-03,Moderate
+Nasik Road Railway Station,Saturday,03-06,High
+Nasik Road Railway Station,Saturday,06-09,High
+Nasik Road Railway Station,Saturday,09-12,Moderate
+Nasik Road Railway Station,Saturday,12-15,Low
+Nasik Road Railway Station,Saturday,15-18,Moderate
+Nasik Road Railway Station,Saturday,18-21,High
+Nasik Road Railway Station,Saturday,21-24,High
+Nasik Road Railway Station,Sunday,00-03,High
+Nasik Road Railway Station,Sunday,03-06,High
+Nasik Road Railway Station,Sunday,06-09,High
+Nasik Road Railway Station,Sunday,09-12,High
+Nasik Road Railway Station,Sunday,12-15,Moderate
+Nasik Road Railway Station,Sunday,15-18,High
+Nasik Road Railway Station,Sunday,18-21,High
+Nasik Road Railway Station,Sunday,21-24,High
+Dwarka,Monday,00-03,Very Low
+Dwarka,Monday,03-06,Low
+Dwarka,Monday,06-09,Moderate
+Dwarka,Monday,09-12,Moderate
+Dwarka,Monday,12-15,Low
+Dwarka,Monday,15-18,Moderate
+Dwarka,Monday,18-21,High
+Dwarka,Monday,21-24,Moderate
+Dwarka,Tuesday,00-03,Very Low
+Dwarka,Tuesday,03-06,Low
+Dwarka,Tuesday,06-09,Moderate
+Dwarka,Tuesday,09-12,Moderate
+Dwarka,Tuesday,12-15,Low
+Dwarka,Tuesday,15-18,Moderate
+Dwarka,Tuesday,18-21,High
+Dwarka,Tuesday,21-24,Moderate
+Dwarka,Wednesday,00-03,Very Low
+Dwarka,Wednesday,03-06,Low
+Dwarka,Wednesday,06-09,High
+Dwarka,Wednesday,09-12,Moderate
+Dwarka,Wednesday,12-15,Low
+Dwarka,Wednesday,15-18,Moderate
+Dwarka,Wednesday,18-21,High
+Dwarka,Wednesday,21-24,Moderate
+Dwarka,Thursday,00-03,Very Low
+Dwarka,Thursday,03-06,Low
+Dwarka,Thursday,06-09,Moderate
+Dwarka,Thursday,09-12,Moderate
+Dwarka,Thursday,12-15,Low
+Dwarka,Thursday,15-18,Moderate
+Dwarka,Thursday,18-21,High
+Dwarka,Thursday,21-24,Moderate
+Dwarka,Friday,00-03,Very Low
+Dwarka,Friday,03-06,Low
+Dwarka,Friday,06-09,Moderate
+Dwarka,Friday,09-12,Moderate
+Dwarka,Friday,12-15,Low
+Dwarka,Friday,15-18,High
+Dwarka,Friday,18-21,High
+Dwarka,Friday,21-24,High
+Dwarka,Saturday,00-03,Low
+Dwarka,Saturday,03-06,Moderate
+Dwarka,Saturday,06-09,High
+Dwarka,Saturday,09-12,High
+Dwarka,Saturday,12-15,Moderate
+Dwarka,Saturday,15-18,High
+Dwarka,Saturday,18-21,High
+Dwarka,Saturday,21-24,High
+Dwarka,Sunday,00-03,Moderate
+Dwarka,Sunday,03-06,High
+Dwarka,Sunday,06-09,High
+Dwarka,Sunday,09-12,High
+Dwarka,Sunday,12-15,High
+Dwarka,Sunday,15-18,High
+Dwarka,Sunday,18-21,High
+Dwarka,Sunday,21-24,High
+Tapovan,Monday,00-03,Very Low
+Tapovan,Monday,03-06,Low
+Tapovan,Monday,06-09,Moderate
+Tapovan,Monday,09-12,Moderate
+Tapovan,Monday,12-15,Low
+Tapovan,Monday,15-18,Moderate
+Tapovan,Monday,18-21,High
+Tapovan,Monday,21-24,Low
+Tapovan,Tuesday,00-03,Very Low
+Tapovan,Tuesday,03-06,Low
+Tapovan,Tuesday,06-09,Moderate
+Tapovan,Tuesday,09-12,Moderate
+Tapovan,Tuesday,12-15,Low
+Tapovan,Tuesday,15-18,Moderate
+Tapovan,Tuesday,18-21,High
+Tapovan,Tuesday,21-24,Low
+Tapovan,Wednesday,00-03,Very Low
+Tapovan,Wednesday,03-06,Low
+Tapovan,Wednesday,06-09,High
+Tapovan,Wednesday,09-12,Moderate
+Tapovan,Wednesday,12-15,Low
+Tapovan,Wednesday,15-18,Moderate
+Tapovan,Wednesday,18-21,High
+Tapovan,Wednesday,21-24,Low
+Tapovan,Thursday,00-03,Very Low
+Tapovan,Thursday,03-06,Low
+Tapovan,Thursday,06-09,Moderate
+Tapovan,Thursday,09-12,Moderate
+Tapovan,Thursday,12-15,Low
+Tapovan,Thursday,15-18,Moderate
+Tapovan,Thursday,18-21,High
+Tapovan,Thursday,21-24,Low
+Tapovan,Friday,00-03,Very Low
+Tapovan,Friday,03-06,Low
+Tapovan,Friday,06-09,Moderate
+Tapovan,Friday,09-12,Moderate
+Tapovan,Friday,12-15,Low
+Tapovan,Friday,15-18,High
+Tapovan,Friday,18-21,High
+Tapovan,Friday,21-24,Moderate
+Tapovan,Saturday,00-03,Low
+Tapovan,Saturday,03-06,Moderate
+Tapovan,Saturday,06-09,High
+Tapovan,Saturday,09-12,High
+Tapovan,Saturday,12-15,Moderate
+Tapovan,Saturday,15-18,High
+Tapovan,Saturday,18-21,High
+Tapovan,Saturday,21-24,Moderate
+Tapovan,Sunday,00-03,Moderate
+Tapovan,Sunday,03-06,High
+Tapovan,Sunday,06-09,High
+Tapovan,Sunday,09-12,High
+Tapovan,Sunday,12-15,High
+Tapovan,Sunday,15-18,High
+Tapovan,Sunday,18-21,High
+Tapovan,Sunday,21-24,High
+Shalimar,Monday,00-03,Very Low
+Shalimar,Monday,03-06,Low
+Shalimar,Monday,06-09,Low
+Shalimar,Monday,09-12,Moderate
+Shalimar,Monday,12-15,Moderate
+Shalimar,Monday,15-18,High
+Shalimar,Monday,18-21,High
+Shalimar,Monday,21-24,Low
+Shalimar,Tuesday,00-03,Very Low
+Shalimar,Tuesday,03-06,Low
+Shalimar,Tuesday,06-09,Low
+Shalimar,Tuesday,09-12,Moderate
+Shalimar,Tuesday,12-15,Moderate
+Shalimar,Tuesday,15-18,High
+Shalimar,Tuesday,18-21,High
+Shalimar,Tuesday,21-24,Low
+Shalimar,Wednesday,00-03,Very Low
+Shalimar,Wednesday,03-06,Low
+Shalimar,Wednesday,06-09,Moderate
+Shalimar,Wednesday,09-12,Moderate
+Shalimar,Wednesday,12-15,Moderate
+Shalimar,Wednesday,15-18,High
+Shalimar,Wednesday,18-21,High
+Shalimar,Wednesday,21-24,Low
+Shalimar,Thursday,00-03,Very Low
+Shalimar,Thursday,03-06,Low
+Shalimar,Thursday,06-09,Low
+Shalimar,Thursday,09-12,Moderate
+Shalimar,Thursday,12-15,Moderate
+Shalimar,Thursday,15-18,High
+Shalimar,Thursday,18-21,High
+Shalimar,Thursday,21-24,Low
+Shalimar,Friday,00-03,Very Low
+Shalimar,Friday,03-06,Low
+Shalimar,Friday,06-09,Low
+Shalimar,Friday,09-12,Moderate
+Shalimar,Friday,12-15,Moderate
+Shalimar,Friday,15-18,High
+Shalimar,Friday,18-21,High
+Shalimar,Friday,21-24,Moderate
+Shalimar,Saturday,00-03,Low
+Shalimar,Saturday,03-06,Moderate
+Shalimar,Saturday,06-09,Moderate
+Shalimar,Saturday,09-12,High
+Shalimar,Saturday,12-15,High
+Shalimar,Saturday,15-18,High
+Shalimar,Saturday,18-21,High
+Shalimar,Saturday,21-24,Moderate
+Shalimar,Sunday,00-03,Moderate
+Shalimar,Sunday,03-06,Moderate
+Shalimar,Sunday,06-09,High
+Shalimar,Sunday,09-12,High
+Shalimar,Sunday,12-15,High
+Shalimar,Sunday,15-18,High
+Shalimar,Sunday,18-21,High
+Shalimar,Sunday,21-24,High
+Panchvati,Monday,00-03,Very Low
+Panchvati,Monday,03-06,Low
+Panchvati,Monday,06-09,Moderate
+Panchvati,Monday,09-12,High
+Panchvati,Monday,12-15,Moderate
+Panchvati,Monday,15-18,High
+Panchvati,Monday,18-21,High
+Panchvati,Monday,21-24,Low
+Panchvati,Tuesday,00-03,Very Low
+Panchvati,Tuesday,03-06,Low
+Panchvati,Tuesday,06-09,Moderate
+Panchvati,Tuesday,09-12,High
+Panchvati,Tuesday,12-15,Moderate
+Panchvati,Tuesday,15-18,High
+Panchvati,Tuesday,18-21,High
+Panchvati,Tuesday,21-24,Low
+Panchvati,Wednesday,00-03,Very Low
+Panchvati,Wednesday,03-06,Low
+Panchvati,Wednesday,06-09,High
+Panchvati,Wednesday,09-12,High
+Panchvati,Wednesday,12-15,Moderate
+Panchvati,Wednesday,15-18,High
+Panchvati,Wednesday,18-21,High
+Panchvati,Wednesday,21-24,Low
+Panchvati,Thursday,00-03,Very Low
+Panchvati,Thursday,03-06,Low
+Panchvati,Thursday,06-09,Moderate
+Panchvati,Thursday,09-12,High
+Panchvati,Thursday,12-15,Moderate
+Panchvati,Thursday,15-18,High
+Panchvati,Thursday,18-21,High
+Panchvati,Thursday,21-24,Low
+Panchvati,Friday,00-03,Very Low
+Panchvati,Friday,03-06,Low
+Panchvati,Friday,06-09,Moderate
+Panchvati,Friday,09-12,High
+Panchvati,Friday,12-15,Moderate
+Panchvati,Friday,15-18,High
+Panchvati,Friday,18-21,High
+Panchvati,Friday,21-24,Moderate
+Panchvati,Saturday,00-03,Low
+Panchvati,Saturday,03-06,Moderate
+Panchvati,Saturday,06-09,High
+Panchvati,Saturday,09-12,High
+Panchvati,Saturday,12-15,High
+Panchvati,Saturday,15-18,High
+Panchvati,Saturday,18-21,High
+Panchvati,Saturday,21-24,Moderate
+Panchvati,Sunday,00-03,Moderate
+Panchvati,Sunday,03-06,High
+Panchvati,Sunday,06-09,High
+Panchvati,Sunday,09-12,High
+Panchvati,Sunday,12-15,High
+Panchvati,Sunday,15-18,High
+Panchvati,Sunday,18-21,High
+Panchvati,Sunday,21-24,High
+Ravivar,Monday,00-03,Very Low
+Ravivar,Monday,03-06,Low
+Ravivar,Monday,06-09,Low
+Ravivar,Monday,09-12,Moderate
+Ravivar,Monday,12-15,Moderate
+Ravivar,Monday,15-18,High
+Ravivar,Monday,18-21,High
+Ravivar,Monday,21-24,Low
+Ravivar,Tuesday,00-03,Very Low
+Ravivar,Tuesday,03-06,Low
+Ravivar,Tuesday,06-09,Low
+Ravivar,Tuesday,09-12,Moderate
+Ravivar,Tuesday,12-15,Moderate
+Ravivar,Tuesday,15-18,High
+Ravivar,Tuesday,18-21,High
+Ravivar,Tuesday,21-24,Low
+Ravivar,Wednesday,00-03,Very Low
+Ravivar,Wednesday,03-06,Low
+Ravivar,Wednesday,06-09,Moderate
+Ravivar,Wednesday,09-12,Moderate
+Ravivar,Wednesday,12-15,Moderate
+Ravivar,Wednesday,15-18,High
+Ravivar,Wednesday,18-21,High
+Ravivar,Wednesday,21-24,Low
+Ravivar,Thursday,00-03,Very Low
+Ravivar,Thursday,03-06,Low
+Ravivar,Thursday,06-09,Low
+Ravivar,Thursday,09-12,Moderate
+Ravivar,Thursday,12-15,Moderate
+Ravivar,Thursday,15-18,High
+Ravivar,Thursday,18-21,High
+Ravivar,Thursday,21-24,Low
+Ravivar,Friday,00-03,Very Low
+Ravivar,Friday,03-06,Low
+Ravivar,Friday,06-09,Low
+Ravivar,Friday,09-12,Moderate
+Ravivar,Friday,12-15,Moderate
+Ravivar,Friday,15-18,High
+Ravivar,Friday,18-21,High
+Ravivar,Friday,21-24,Moderate
+Ravivar,Saturday,00-03,Low
+Ravivar,Saturday,03-06,Moderate
+Ravivar,Saturday,06-09,Moderate
+Ravivar,Saturday,09-12,High
+Ravivar,Saturday,12-15,High
+Ravivar,Saturday,15-18,High
+Ravivar,Saturday,18-21,High
+Ravivar,Saturday,21-24,Moderate
+Ravivar,Sunday,00-03,Moderate
+Ravivar,Sunday,03-06,Moderate
+Ravivar,Sunday,06-09,High
+Ravivar,Sunday,09-12,High
+Ravivar,Sunday,12-15,High
+Ravivar,Sunday,15-18,High
+Ravivar,Sunday,18-21,High
+Ravivar,Sunday,21-24,High
+Kalaram Mandir,Monday,00-03,Very Low
+Kalaram Mandir,Monday,03-06,Low
+Kalaram Mandir,Monday,06-09,Moderate
+Kalaram Mandir,Monday,09-12,High
+Kalaram Mandir,Monday,12-15,Moderate
+Kalaram Mandir,Monday,15-18,High
+Kalaram Mandir,Monday,18-21,High
+Kalaram Mandir,Monday,21-24,Low
+Kalaram Mandir,Tuesday,00-03,Very Low
+Kalaram Mandir,Tuesday,03-06,Low
+Kalaram Mandir,Tuesday,06-09,Moderate
+Kalaram Mandir,Tuesday,09-12,High
+Kalaram Mandir,Tuesday,12-15,Moderate
+Kalaram Mandir,Tuesday,15-18,High
+Kalaram Mandir,Tuesday,18-21,High
+Kalaram Mandir,Tuesday,21-24,Low
+Kalaram Mandir,Wednesday,00-03,Very Low
+Kalaram Mandir,Wednesday,03-06,Low
+Kalaram Mandir,Wednesday,06-09,High
+Kalaram Mandir,Wednesday,09-12,High
+Kalaram Mandir,Wednesday,12-15,Moderate
+Kalaram Mandir,Wednesday,15-18,High
+Kalaram Mandir,Wednesday,18-21,High
+Kalaram Mandir,Wednesday,21-24,Low
+Kalaram Mandir,Thursday,00-03,Very Low
+Kalaram Mandir,Thursday,03-06,Low
+Kalaram Mandir,Thursday,06-09,Moderate
+Kalaram Mandir,Thursday,09-12,High
+Kalaram Mandir,Thursday,12-15,Moderate
+Kalaram Mandir,Thursday,15-18,High
+Kalaram Mandir,Thursday,18-21,High
+Kalaram Mandir,Thursday,21-24,Low
+Kalaram Mandir,Friday,00-03,Very Low
+Kalaram Mandir,Friday,03-06,Low
+Kalaram Mandir,Friday,06-09,Moderate
+Kalaram Mandir,Friday,09-12,High
+Kalaram Mandir,Friday,12-15,Moderate
+Kalaram Mandir,Friday,15-18,High
+Kalaram Mandir,Friday,18-21,High
+Kalaram Mandir,Friday,21-24,Moderate
+Kalaram Mandir,Saturday,00-03,Low
+Kalaram Mandir,Saturday,03-06,Moderate
+Kalaram Mandir,Saturday,06-09,High
+Kalaram Mandir,Saturday,09-12,High
+Kalaram Mandir,Saturday,12-15,High
+Kalaram Mandir,Saturday,15-18,High
+Kalaram Mandir,Saturday,18-21,High
+Kalaram Mandir,Saturday,21-24,Moderate
+Kalaram Mandir,Sunday,00-03,Moderate
+Kalaram Mandir,Sunday,03-06,High
+Kalaram Mandir,Sunday,06-09,High
+Kalaram Mandir,Sunday,09-12,High
+Kalaram Mandir,Sunday,12-15,High
+Kalaram Mandir,Sunday,15-18,High
+Kalaram Mandir,Sunday,18-21,High
+Kalaram Mandir,Sunday,21-24,High
+Nimani,Monday,00-03,Very Low
+Nimani,Monday,03-06,Low
+Nimani,Monday,06-09,Low
+Nimani,Monday,09-12,Moderate
+Nimani,Monday,12-15,Moderate
+Nimani,Monday,15-18,High
+Nimani,Monday,18-21,High
+Nimani,Monday,21-24,Low
+Nimani,Tuesday,00-03,Very Low
+Nimani,Tuesday,03-06,Low
+Nimani,Tuesday,06-09,Low
+Nimani,Tuesday,09-12,Moderate
+Nimani,Tuesday,12-15,Moderate
+Nimani,Tuesday,15-18,High
+Nimani,Tuesday,18-21,High
+Nimani,Tuesday,21-24,Low
+Nimani,Wednesday,00-03,Very Low
+Nimani,Wednesday,03-06,Low
+Nimani,Wednesday,06-09,Moderate
+Nimani,Wednesday,09-12,Moderate
+Nimani,Wednesday,12-15,Moderate
+Nimani,Wednesday,15-18,High
+Nimani,Wednesday,18-21,High
+Nimani,Wednesday,21-24,Low
+Nimani,Thursday,00-03,Very Low
+Nimani,Thursday,03-06,Low
+Nimani,Thursday,06-09,Low
+Nimani,Thursday,09-12,Moderate
+Nimani,Thursday,12-15,Moderate
+Nimani,Thursday,15-18,High
+Nimani,Thursday,18-21,High
+Nimani,Thursday,21-24,Low
+Nimani,Friday,00-03,Very Low
+Nimani,Friday,03-06,Low
+Nimani,Friday,06-09,Low
+Nimani,Friday,09-12,Moderate
+Nimani,Friday,12-15,Moderate
+Nimani,Friday,15-18,High
+Nimani,Friday,18-21,High
+Nimani,Friday,21-24,Low
+Nimani,Saturday,00-03,Low
+Nimani,Saturday,03-06,Moderate
+Nimani,Saturday,06-09,Moderate
+Nimani,Saturday,09-12,High
+Nimani,Saturday,12-15,High
+Nimani,Saturday,15-18,High
+Nimani,Saturday,18-21,High
+Nimani,Saturday,21-24,Moderate
+Nimani,Sunday,00-03,Moderate
+Nimani,Sunday,03-06,Moderate
+Nimani,Sunday,06-09,High
+Nimani,Sunday,09-12,High
+Nimani,Sunday,12-15,High
+Nimani,Sunday,15-18,High
+Nimani,Sunday,18-21,High
+Nimani,Sunday,21-24,High
+Mumbai Naka,Monday,00-03,Very Low
+Mumbai Naka,Monday,03-06,Moderate
+Mumbai Naka,Monday,06-09,High
+Mumbai Naka,Monday,09-12,Moderate
+Mumbai Naka,Monday,12-15,Low
+Mumbai Naka,Monday,15-18,Moderate
+Mumbai Naka,Monday,18-21,High
+Mumbai Naka,Monday,21-24,Moderate
+Mumbai Naka,Tuesday,00-03,Very Low
+Mumbai Naka,Tuesday,03-06,Moderate
+Mumbai Naka,Tuesday,06-09,High
+Mumbai Naka,Tuesday,09-12,Moderate
+Mumbai Naka,Tuesday,12-15,Low
+Mumbai Naka,Tuesday,15-18,Moderate
+Mumbai Naka,Tuesday,18-21,High
+Mumbai Naka,Tuesday,21-24,Moderate
+Mumbai Naka,Wednesday,00-03,Very Low
+Mumbai Naka,Wednesday,03-06,Moderate
+Mumbai Naka,Wednesday,06-09,High
+Mumbai Naka,Wednesday,09-12,Moderate
+Mumbai Naka,Wednesday,12-15,Low
+Mumbai Naka,Wednesday,15-18,Moderate
+Mumbai Naka,Wednesday,18-21,High
+Mumbai Naka,Wednesday,21-24,Moderate
+Mumbai Naka,Thursday,00-03,Very Low
+Mumbai Naka,Thursday,03-06,Moderate
+Mumbai Naka,Thursday,06-09,High
+Mumbai Naka,Thursday,09-12,Moderate
+Mumbai Naka,Thursday,12-15,Low
+Mumbai Naka,Thursday,15-18,Moderate
+Mumbai Naka,Thursday,18-21,High
+Mumbai Naka,Thursday,21-24,Moderate
+Mumbai Naka,Friday,00-03,Very Low
+Mumbai Naka,Friday,03-06,Moderate
+Mumbai Naka,Friday,06-09,High
+Mumbai Naka,Friday,09-12,Moderate
+Mumbai Naka,Friday,12-15,Low
+Mumbai Naka,Friday,15-18,High
+Mumbai Naka,Friday,18-21,High
+Mumbai Naka,Friday,21-24,High
+Mumbai Naka,Saturday,00-03,Low
+Mumbai Naka,Saturday,03-06,Moderate
+Mumbai Naka,Saturday,06-09,High
+Mumbai Naka,Saturday,09-12,High
+Mumbai Naka,Saturday,12-15,Moderate
+Mumbai Naka,Saturday,15-18,Low
+Mumbai Naka,Saturday,18-21,Moderate
+Mumbai Naka,Saturday,21-24,High
+Mumbai Naka,Sunday,00-03,High
+Mumbai Naka,Sunday,03-06,Moderate
+Mumbai Naka,Sunday,06-09,Moderate
+Mumbai Naka,Sunday,09-12,High
+Mumbai Naka,Sunday,12-15,High
+Mumbai Naka,Sunday,15-18,High
+Mumbai Naka,Sunday,18-21,High
+Mumbai Naka,Sunday,21-24,High
+Gangaapur Road,Monday,00-03,Very Low
+Gangaapur Road,Monday,03-06,Low
+Gangaapur Road,Monday,06-09,Moderate
+Gangaapur Road,Monday,09-12,Moderate
+Gangaapur Road,Monday,12-15,Moderate
+Gangaapur Road,Monday,15-18,Moderate
+Gangaapur Road,Monday,18-21,High
+Gangaapur Road,Monday,21-24,Low
+Gangaapur Road,Tuesday,00-03,Very Low
+Gangaapur Road,Tuesday,03-06,Low
+Gangaapur Road,Tuesday,06-09,Moderate
+Gangaapur Road,Tuesday,09-12,Moderate
+Gangaapur Road,Tuesday,12-15,Moderate
+Gangaapur Road,Tuesday,15-18,Moderate
+Gangaapur Road,Tuesday,18-21,High
+Gangaapur Road,Tuesday,21-24,Low
+Gangaapur Road,Wednesday,00-03,Very Low
+Gangaapur Road,Wednesday,03-06,Low
+Gangaapur Road,Wednesday,06-09,High
+Gangaapur Road,Wednesday,09-12,Moderate
+Gangaapur Road,Wednesday,12-15,Moderate
+Gangaapur Road,Wednesday,15-18,Moderate
+Gangaapur Road,Wednesday,18-21,High
+Gangaapur Road,Wednesday,21-24,Low
+Gangaapur Road,Thursday,00-03,Very Low
+Gangaapur Road,Thursday,03-06,Low
+Gangaapur Road,Thursday,06-09,Moderate
+Gangaapur Road,Thursday,09-12,Moderate
+Gangaapur Road,Thursday,12-15,Moderate
+Gangaapur Road,Thursday,15-18,Moderate
+Gangaapur Road,Thursday,18-21,High
+Gangaapur Road,Thursday,21-24,Low
+Gangaapur Road,Friday,00-03,Very Low
+Gangaapur Road,Friday,03-06,Low
+Gangaapur Road,Friday,06-09,Moderate
+Gangaapur Road,Friday,09-12,Moderate
+Gangaapur Road,Friday,12-15,Moderate
+Gangaapur Road,Friday,15-18,High
+Gangaapur Road,Friday,18-21,High
+Gangaapur Road,Friday,21-24,Moderate
+Gangaapur Road,Saturday,00-03,Low
+Gangaapur Road,Saturday,03-06,Moderate
+Gangaapur Road,Saturday,06-09,High
+Gangaapur Road,Saturday,09-12,High
+Gangaapur Road,Saturday,12-15,Moderate
+Gangaapur Road,Saturday,15-18,Moderate
+Gangaapur Road,Saturday,18-21,High
+Gangaapur Road,Saturday,21-24,Moderate
+Gangaapur Road,Sunday,00-03,Moderate
+Gangaapur Road,Sunday,03-06,Moderate
+Gangaapur Road,Sunday,06-09,High
+Gangaapur Road,Sunday,09-12,High
+Gangaapur Road,Sunday,12-15,High
+Gangaapur Road,Sunday,15-18,High
+Gangaapur Road,Sunday,18-21,High
+Gangaapur Road,Sunday,21-24,High
+Ashok Stambh,Monday,00-03,Very Low
+Ashok Stambh,Monday,03-06,Low
+Ashok Stambh,Monday,06-09,Low
+Ashok Stambh,Monday,09-12,Moderate
+Ashok Stambh,Monday,12-15,Moderate
+Ashok Stambh,Monday,15-18,High
+Ashok Stambh,Monday,18-21,High
+Ashok Stambh,Monday,21-24,Low
+Ashok Stambh,Tuesday,00-03,Very Low
+Ashok Stambh,Tuesday,03-06,Low
+Ashok Stambh,Tuesday,06-09,Low
+Ashok Stambh,Tuesday,09-12,Moderate
+Ashok Stambh,Tuesday,12-15,Moderate
+Ashok Stambh,Tuesday,15-18,High
+Ashok Stambh,Tuesday,18-21,High
+Ashok Stambh,Tuesday,21-24,Low
+Ashok Stambh,Wednesday,00-03,Very Low
+Ashok Stambh,Wednesday,03-06,Low
+Ashok Stambh,Wednesday,06-09,Moderate
+Ashok Stambh,Wednesday,09-12,Moderate
+Ashok Stambh,Wednesday,12-15,Moderate
+Ashok Stambh,Wednesday,15-18,High
+Ashok Stambh,Wednesday,18-21,High
+Ashok Stambh,Wednesday,21-24,Low
+Ashok Stambh,Thursday,00-03,Very Low
+Ashok Stambh,Thursday,03-06,Low
+Ashok Stambh,Thursday,06-09,Low
+Ashok Stambh,Thursday,09-12,Moderate
+Ashok Stambh,Thursday,12-15,Moderate
+Ashok Stambh,Thursday,15-18,High
+Ashok Stambh,Thursday,18-21,High
+Ashok Stambh,Thursday,21-24,Low
+Ashok Stambh,Friday,00-03,Very Low
+Ashok Stambh,Friday,03-06,Low
+Ashok Stambh,Friday,06-09,Low
+Ashok Stambh,Friday,09-12,Moderate
+Ashok Stambh,Friday,12-15,Moderate
+Ashok Stambh,Friday,15-18,High
+Ashok Stambh,Friday,18-21,High
+Ashok Stambh,Friday,21-24,Moderate
+Ashok Stambh,Saturday,00-03,Low
+Ashok Stambh,Saturday,03-06,Moderate
+Ashok Stambh,Saturday,06-09,Moderate
+Ashok Stambh,Saturday,09-12,High
+Ashok Stambh,Saturday,12-15,High
+Ashok Stambh,Saturday,15-18,Moderate
+Ashok Stambh,Saturday,18-21,Moderate
+Ashok Stambh,Saturday,21-24,High
+Ashok Stambh,Sunday,00-03,Moderate
+Ashok Stambh,Sunday,03-06,Moderate
+Ashok Stambh,Sunday,06-09,Moderate
+Ashok Stambh,Sunday,09-12,High
+Ashok Stambh,Sunday,12-15,High
+Ashok Stambh,Sunday,15-18,High
+Ashok Stambh,Sunday,18-21,High
+Ashok Stambh,Sunday,21-24,Very Low
+Adgaon Naka,Monday,00-03,Low
+Adgaon Naka,Monday,03-06,Moderate
+Adgaon Naka,Monday,06-09,Moderate
+Adgaon Naka,Monday,09-12,Low
+Adgaon Naka,Monday,12-15,Moderate
+Adgaon Naka,Monday,15-18,High
+Adgaon Naka,Monday,18-21,Moderate
+Adgaon Naka,Monday,21-24,Very Low
+Adgaon Naka,Tuesday,00-03,Low
+Adgaon Naka,Tuesday,03-06,Moderate
+Adgaon Naka,Tuesday,06-09,Moderate
+Adgaon Naka,Tuesday,09-12,Low
+Adgaon Naka,Tuesday,12-15,Moderate
+Adgaon Naka,Tuesday,15-18,High
+Adgaon Naka,Tuesday,18-21,Moderate
+Adgaon Naka,Tuesday,21-24,Very Low
+Adgaon Naka,Wednesday,00-03,Low
+Adgaon Naka,Wednesday,03-06,High
+Adgaon Naka,Wednesday,06-09,Moderate
+Adgaon Naka,Wednesday,09-12,Low
+Adgaon Naka,Wednesday,12-15,Moderate
+Adgaon Naka,Wednesday,15-18,High
+Adgaon Naka,Wednesday,18-21,Moderate
+Adgaon Naka,Wednesday,21-24,Very Low
+Adgaon Naka,Thursday,00-03,Low
+Adgaon Naka,Thursday,03-06,Moderate
+Adgaon Naka,Thursday,06-09,Moderate
+Adgaon Naka,Thursday,09-12,Low
+Adgaon Naka,Thursday,12-15,Moderate
+Adgaon Naka,Thursday,15-18,High
+Adgaon Naka,Thursday,18-21,Moderate
+Adgaon Naka,Thursday,21-24,Very Low
+Adgaon Naka,Friday,00-03,Low
+Adgaon Naka,Friday,03-06,Moderate
+Adgaon Naka,Friday,06-09,Moderate
+Adgaon Naka,Friday,09-12,Low
+Adgaon Naka,Friday,12-15,High
+Adgaon Naka,Friday,15-18,High
+Adgaon Naka,Friday,18-21,High
+Adgaon Naka,Friday,21-24,Low
+Adgaon Naka,Saturday,00-03,Moderate
+Adgaon Naka,Saturday,03-06,High
+Adgaon Naka,Saturday,06-09,High
+Adgaon Naka,Saturday,09-12,Moderate
+Adgaon Naka,Saturday,12-15,Low
+Adgaon Naka,Saturday,15-18,Moderate
+Adgaon Naka,Saturday,18-21,High
+Adgaon Naka,Saturday,21-24,High
+Adgaon Naka,Sunday,00-03,Moderate
+Adgaon Naka,Sunday,03-06,Moderate
+Adgaon Naka,Sunday,06-09,High
+Adgaon Naka,Sunday,09-12,High
+Adgaon Naka,Sunday,12-15,High
+Adgaon Naka,Sunday,15-18,High
+Adgaon Naka,Sunday,18-21,High
+Adgaon Naka,Sunday,21-24,High
+CBS,Monday,00-03,Moderate
+CBS,Monday,03-06,High
+CBS,Monday,06-09,High
+CBS,Monday,09-12,Moderate
+CBS,Monday,12-15,Low
+CBS,Monday,15-18,Moderate
+CBS,Monday,18-21,High
+CBS,Monday,21-24,High
+CBS,Tuesday,00-03,Moderate
+CBS,Tuesday,03-06,High
+CBS,Tuesday,06-09,High
+CBS,Tuesday,09-12,Moderate
+CBS,Tuesday,12-15,Low
+CBS,Tuesday,15-18,Moderate
+CBS,Tuesday,18-21,High
+CBS,Tuesday,21-24,High
+CBS,Wednesday,00-03,Moderate
+CBS,Wednesday,03-06,High
+CBS,Wednesday,06-09,High
+CBS,Wednesday,09-12,Moderate
+CBS,Wednesday,12-15,Low
+CBS,Wednesday,15-18,Moderate
+CBS,Wednesday,18-21,High
+CBS,Wednesday,21-24,High
+CBS,Thursday,00-03,Moderate
+CBS,Thursday,03-06,High
+CBS,Thursday,06-09,High
+CBS,Thursday,09-12,Moderate
+CBS,Thursday,12-15,Low
+CBS,Thursday,15-18,Moderate
+CBS,Thursday,18-21,High
+CBS,Thursday,21-24,High
+CBS,Friday,00-03,High
+CBS,Friday,03-06,High
+CBS,Friday,06-09,High
+CBS,Friday,09-12,Moderate
+CBS,Friday,12-15,Moderate
+CBS,Friday,15-18,High
+CBS,Friday,18-21,High
+CBS,Friday,21-24,High
+CBS,Saturday,00-03,High
+CBS,Saturday,03-06,High
+CBS,Saturday,06-09,High
+CBS,Saturday,09-12,High
+CBS,Saturday,12-15,High
+CBS,Saturday,15-18,High
+CBS,Saturday,18-21,High
+CBS,Saturday,21-24,Moderate
+CBS,Sunday,00-03,High
+CBS,Sunday,03-06,High
+CBS,Sunday,06-09,High
+CBS,Sunday,09-12,High
+CBS,Sunday,12-15,High
+CBS,Sunday,15-18,High
+CBS,Sunday,18-21,High
+CBS,Sunday,21-24,High
+Trimbakeshwar Road,Monday,00-03,Low
+Trimbakeshwar Road,Monday,03-06,Moderate
+Trimbakeshwar Road,Monday,06-09,Moderate
+Trimbakeshwar Road,Monday,09-12,Low
+Trimbakeshwar Road,Monday,12-15,Very Low
+Trimbakeshwar Road,Monday,15-18,Low
+Trimbakeshwar Road,Monday,18-21,Moderate
+Trimbakeshwar Road,Monday,21-24,Low
+Trimbakeshwar Road,Tuesday,00-03,Low
+Trimbakeshwar Road,Tuesday,03-06,Moderate
+Trimbakeshwar Road,Tuesday,06-09,Moderate
+Trimbakeshwar Road,Tuesday,09-12,Low
+Trimbakeshwar Road,Tuesday,12-15,Very Low
+Trimbakeshwar Road,Tuesday,15-18,Low
+Trimbakeshwar Road,Tuesday,18-21,Moderate
+Trimbakeshwar Road,Tuesday,21-24,Low
+Trimbakeshwar Road,Wednesday,00-03,Low
+Trimbakeshwar Road,Wednesday,03-06,Moderate
+Trimbakeshwar Road,Wednesday,06-09,High
+Trimbakeshwar Road,Wednesday,09-12,Low
+Trimbakeshwar Road,Wednesday,12-15,Very Low
+Trimbakeshwar Road,Wednesday,15-18,Low
+Trimbakeshwar Road,Wednesday,18-21,Moderate
+Trimbakeshwar Road,Wednesday,21-24,Low
+Trimbakeshwar Road,Thursday,00-03,Low
+Trimbakeshwar Road,Thursday,03-06,Moderate
+Trimbakeshwar Road,Thursday,06-09,Moderate
+Trimbakeshwar Road,Thursday,09-12,Low
+Trimbakeshwar Road,Thursday,12-15,Very Low
+Trimbakeshwar Road,Thursday,15-18,Low
+Trimbakeshwar Road,Thursday,18-21,Moderate
+Trimbakeshwar Road,Thursday,21-24,Low
+Trimbakeshwar Road,Friday,00-03,Low
+Trimbakeshwar Road,Friday,03-06,Moderate
+Trimbakeshwar Road,Friday,06-09,Moderate
+Trimbakeshwar Road,Friday,09-12,Low
+Trimbakeshwar Road,Friday,12-15,Low
+Trimbakeshwar Road,Friday,15-18,Moderate
+Trimbakeshwar Road,Friday,18-21,High
+Trimbakeshwar Road,Friday,21-24,Moderate
+Trimbakeshwar Road,Saturday,00-03,Moderate
+Trimbakeshwar Road,Saturday,03-06,High
+Trimbakeshwar Road,Saturday,06-09,Moderate
+Trimbakeshwar Road,Saturday,09-12,Moderate
+Trimbakeshwar Road,Saturday,12-15,High
+Trimbakeshwar Road,Saturday,15-18,High
+Trimbakeshwar Road,Saturday,18-21,Moderate
+Trimbakeshwar Road,Saturday,21-24,Moderate
+Trimbakeshwar Road,Sunday,00-03,High
+Trimbakeshwar Road,Sunday,03-06,High
+Trimbakeshwar Road,Sunday,06-09,Moderate
+Trimbakeshwar Road,Sunday,09-12,High
+Trimbakeshwar Road,Sunday,12-15,High
+Trimbakeshwar Road,Sunday,15-18,High
+Trimbakeshwar Road,Sunday,18-21,High
+Trimbakeshwar Road,Sunday,21-24,Moderate
+Trimbakeshwar,Monday,00-03,Moderate
+Trimbakeshwar,Monday,03-06,High
+Trimbakeshwar,Monday,06-09,High
+Trimbakeshwar,Monday,09-12,Moderate
+Trimbakeshwar,Monday,12-15,Low
+Trimbakeshwar,Monday,15-18,Moderate
+Trimbakeshwar,Monday,18-21,High
+Trimbakeshwar,Monday,21-24,High
+Trimbakeshwar,Tuesday,00-03,Moderate
+Trimbakeshwar,Tuesday,03-06,High
+Trimbakeshwar,Tuesday,06-09,High
+Trimbakeshwar,Tuesday,09-12,Moderate
+Trimbakeshwar,Tuesday,12-15,Low
+Trimbakeshwar,Tuesday,15-18,Moderate
+Trimbakeshwar,Tuesday,18-21,High
+Trimbakeshwar,Tuesday,21-24,High
+Trimbakeshwar,Wednesday,00-03,Moderate
+Trimbakeshwar,Wednesday,03-06,High
+Trimbakeshwar,Wednesday,06-09,High
+Trimbakeshwar,Wednesday,09-12,High
+Trimbakeshwar,Wednesday,12-15,Low
+Trimbakeshwar,Wednesday,15-18,Moderate
+Trimbakeshwar,Wednesday,18-21,High
+Trimbakeshwar,Wednesday,21-24,High
+Trimbakeshwar,Thursday,00-03,Moderate
+Trimbakeshwar,Thursday,03-06,High
+Trimbakeshwar,Thursday,06-09,High
+Trimbakeshwar,Thursday,09-12,Moderate
+Trimbakeshwar,Thursday,12-15,Low
+Trimbakeshwar,Thursday,15-18,Moderate
+Trimbakeshwar,Thursday,18-21,High
+Trimbakeshwar,Thursday,21-24,High
+Trimbakeshwar,Friday,00-03,High
+Trimbakeshwar,Friday,03-06,High
+Trimbakeshwar,Friday,06-09,High
+Trimbakeshwar,Friday,09-12,Moderate
+Trimbakeshwar,Friday,12-15,Moderate
+Trimbakeshwar,Friday,15-18,High
+Trimbakeshwar,Friday,18-21,High
+Trimbakeshwar,Friday,21-24,High
+Trimbakeshwar,Saturday,00-03,High
+Trimbakeshwar,Saturday,03-06,High
+Trimbakeshwar,Saturday,06-09,Moderate
+Trimbakeshwar,Saturday,09-12,High
+Trimbakeshwar,Saturday,12-15,High
+Trimbakeshwar,Saturday,15-18,High
+Trimbakeshwar,Saturday,18-21,High
+Trimbakeshwar,Saturday,21-24,Moderate
+Trimbakeshwar,Sunday,00-03,High
+Trimbakeshwar,Sunday,03-06,High
+Trimbakeshwar,Sunday,06-09,High
+Trimbakeshwar,Sunday,09-12,High
+Trimbakeshwar,Sunday,12-15,High
+Trimbakeshwar,Sunday,15-18,High
+Trimbakeshwar,Sunday,18-21,High
+Trimbakeshwar,Sunday,21-24,Moderate
+Other,Monday,00-03,Very Low
+Other,Monday,03-06,Low
+Other,Monday,06-09,Low
+Other,Monday,09-12,Very Low
+Other,Monday,12-15,Very Low
+Other,Monday,15-18,Very Low
+Other,Monday,18-21,Low
+Other,Monday,21-24,Very Low
+Other,Tuesday,00-03,Very Low
+Other,Tuesday,03-06,Low
+Other,Tuesday,06-09,Low
+Other,Tuesday,09-12,Very Low
+Other,Tuesday,12-15,Very Low
+Other,Tuesday,15-18,Very Low
+Other,Tuesday,18-21,Low
+Other,Tuesday,21-24,Very Low
+Other,Wednesday,00-03,Very Low
+Other,Wednesday,03-06,Low
+Other,Wednesday,06-09,Moderate
+Other,Wednesday,09-12,Very Low
+Other,Wednesday,12-15,Very Low
+Other,Wednesday,15-18,Very Low
+Other,Wednesday,18-21,Low
+Other,Wednesday,21-24,Very Low
+Other,Thursday,00-03,Very Low
+Other,Thursday,03-06,Low
+Other,Thursday,06-09,Low
+Other,Thursday,09-12,Very Low
+Other,Thursday,12-15,Very Low
+Other,Thursday,15-18,Very Low
+Other,Thursday,18-21,Low
+Other,Thursday,21-24,Very Low
+Other,Friday,00-03,Low
+Other,Friday,03-06,Low
+Other,Friday,06-09,Low
+Other,Friday,09-12,Very Low
+Other,Friday,12-15,Very Low
+Other,Friday,15-18,Low
+Other,Friday,18-21,Moderate
+Other,Friday,21-24,Low
+Other,Saturday,00-03,Low
+Other,Saturday,03-06,Moderate
+Other,Saturday,06-09,Moderate
+Other,Saturday,09-12,Low
+Other,Saturday,12-15,Very Low
+Other,Saturday,15-18,Low
+Other,Saturday,18-21,Moderate
+Other,Saturday,21-24,Low
+Other,Sunday,00-03,Moderate
+Other,Sunday,03-06,Moderate
+Other,Sunday,06-09,Moderate
+Other,Sunday,09-12,Low
+Other,Sunday,12-15,Low
+Other,Sunday,15-18,Moderate
+Other,Sunday,18-21,High
+Other,Sunday,21-24,Moderate
+Nasik Road Railway Station,Monday,00-03,crowd_level
+Nasik Road Railway Station,Monday,03-06,Low
+Nasik Road Railway Station,Monday,06-09,Low
+Nasik Road Railway Station,Monday,09-12,Moderate
+Nasik Road Railway Station,Monday,12-15,High
+Nasik Road Railway Station,Monday,15-18,Moderate
+Nasik Road Railway Station,Monday,18-21,Very Low
+Nasik Road Railway Station,Monday,21-24,Very High
+Nasik Road Railway Station,Tuesday,00-03,Moderate
+Nasik Road Railway Station,Tuesday,03-06,Very Low
+Nasik Road Railway Station,Tuesday,06-09,Very Low
+Nasik Road Railway Station,Tuesday,09-12,High
+Nasik Road Railway Station,Tuesday,12-15,Moderate
+Nasik Road Railway Station,Tuesday,15-18,Low
+Nasik Road Railway Station,Tuesday,18-21,Moderate
+Nasik Road Railway Station,Tuesday,21-24,Very High
+Nasik Road Railway Station,Wednesday,00-03,Low
+Nasik Road Railway Station,Wednesday,03-06,Very Low
+Nasik Road Railway Station,Wednesday,06-09,Low
+Nasik Road Railway Station,Wednesday,09-12,High
+Nasik Road Railway Station,Wednesday,12-15,High
+Nasik Road Railway Station,Wednesday,15-18,Moderate
+Nasik Road Railway Station,Wednesday,18-21,Low
+Nasik Road Railway Station,Wednesday,21-24,Very High
+Nasik Road Railway Station,Thursday,00-03,Low
+Nasik Road Railway Station,Thursday,03-06,Low
+Nasik Road Railway Station,Thursday,06-09,Very Low
+Nasik Road Railway Station,Thursday,09-12,High
+Nasik Road Railway Station,Thursday,12-15,Moderate
+Nasik Road Railway Station,Thursday,15-18,Moderate
+Nasik Road Railway Station,Thursday,18-21,Low
+Nasik Road Railway Station,Thursday,21-24,High
+Nasik Road Railway Station,Friday,00-03,Low
+Nasik Road Railway Station,Friday,03-06,Low
+Nasik Road Railway Station,Friday,06-09,Very Low
+Nasik Road Railway Station,Friday,09-12,High
+Nasik Road Railway Station,Friday,12-15,Moderate
+Nasik Road Railway Station,Friday,15-18,High
+Nasik Road Railway Station,Friday,18-21,Low
+Nasik Road Railway Station,Friday,21-24,Moderate
+Nasik Road Railway Station,Saturday,00-03,Low
+Nasik Road Railway Station,Saturday,03-06,Very Low
+Nasik Road Railway Station,Saturday,06-09,Very Low
+Nasik Road Railway Station,Saturday,09-12,Very High
+Nasik Road Railway Station,Saturday,12-15,Moderate
+Nasik Road Railway Station,Saturday,15-18,Moderate
+Nasik Road Railway Station,Saturday,18-21,Low
+Nasik Road Railway Station,Saturday,21-24,Very High
+Nasik Road Railway Station,Sunday,00-03,Very Low
+Nasik Road Railway Station,Sunday,03-06,Very Low
+Nasik Road Railway Station,Sunday,06-09,Very Low
+Nasik Road Railway Station,Sunday,09-12,Moderate
+Nasik Road Railway Station,Sunday,12-15,Moderate
+Nasik Road Railway Station,Sunday,15-18,Moderate
+Nasik Road Railway Station,Sunday,18-21,Low
+Nasik Road Railway Station,Sunday,21-24,Very High
+Dwarka,Monday,00-03,Low
+Dwarka,Monday,03-06,Low
+Dwarka,Monday,06-09,Very Low
+Dwarka,Monday,09-12,Very High
+Dwarka,Monday,12-15,High
+Dwarka,Monday,15-18,Low
+Dwarka,Monday,18-21,Low
+Dwarka,Monday,21-24,High
+Dwarka,Tuesday,00-03,Low
+Dwarka,Tuesday,03-06,Very Low
+Dwarka,Tuesday,06-09,Low
+Dwarka,Tuesday,09-12,Moderate
+Dwarka,Tuesday,12-15,High
+Dwarka,Tuesday,15-18,Moderate
+Dwarka,Tuesday,18-21,Low
+Dwarka,Tuesday,21-24,High
+Dwarka,Wednesday,00-03,Moderate
+Dwarka,Wednesday,03-06,Low
+Dwarka,Wednesday,06-09,Low
+Dwarka,Wednesday,09-12,Moderate
+Dwarka,Wednesday,12-15,High
+Dwarka,Wednesday,15-18,Moderate
+Dwarka,Wednesday,18-21,Moderate
+Dwarka,Wednesday,21-24,High
+Dwarka,Thursday,00-03,Moderate
+Dwarka,Thursday,03-06,Very Low
+Dwarka,Thursday,06-09,Very Low
+Dwarka,Thursday,09-12,Very High
+Dwarka,Thursday,12-15,Moderate
+Dwarka,Thursday,15-18,Low
+Dwarka,Thursday,18-21,Very Low
+Dwarka,Thursday,21-24,High
+Dwarka,Friday,00-03,Very Low
+Dwarka,Friday,03-06,Low
+Dwarka,Friday,06-09,Low
+Dwarka,Friday,09-12,Very High
+Dwarka,Friday,12-15,Moderate
+Dwarka,Friday,15-18,Moderate
+Dwarka,Friday,18-21,Low
+Dwarka,Friday,21-24,Moderate
+Dwarka,Saturday,00-03,Low
+Dwarka,Saturday,03-06,Very Low
+Dwarka,Saturday,06-09,Very Low
+Dwarka,Saturday,09-12,High
+Dwarka,Saturday,12-15,Moderate
+Dwarka,Saturday,15-18,Moderate
+Dwarka,Saturday,18-21,Low
+Dwarka,Saturday,21-24,High
+Dwarka,Sunday,00-03,Low
+Dwarka,Sunday,03-06,Very Low
+Dwarka,Sunday,06-09,Very Low
+Dwarka,Sunday,09-12,High
+Dwarka,Sunday,12-15,Moderate
+Dwarka,Sunday,15-18,Moderate
+Dwarka,Sunday,18-21,Low
+Dwarka,Sunday,21-24,Very High
+Tapovan,Monday,00-03,Low
+Tapovan,Monday,03-06,Low
+Tapovan,Monday,06-09,Very Low
+Tapovan,Monday,09-12,High
+Tapovan,Monday,12-15,Moderate
+Tapovan,Monday,15-18,Moderate
+Tapovan,Monday,18-21,Low
+Tapovan,Monday,21-24,High
+Tapovan,Tuesday,00-03,Low
+Tapovan,Tuesday,03-06,Low
+Tapovan,Tuesday,06-09,Very Low
+Tapovan,Tuesday,09-12,Moderate
+Tapovan,Tuesday,12-15,High
+Tapovan,Tuesday,15-18,High
+Tapovan,Tuesday,18-21,Moderate
+Tapovan,Tuesday,21-24,Moderate
+Tapovan,Wednesday,00-03,Very Low
+Tapovan,Wednesday,03-06,Very Low
+Tapovan,Wednesday,06-09,Low
+Tapovan,Wednesday,09-12,High
+Tapovan,Wednesday,12-15,Low
+Tapovan,Wednesday,15-18,Moderate
+Tapovan,Wednesday,18-21,Low
+Tapovan,Wednesday,21-24,High
+Tapovan,Thursday,00-03,Moderate
+Tapovan,Thursday,03-06,Low
+Tapovan,Thursday,06-09,Low
+Tapovan,Thursday,09-12,High
+Tapovan,Thursday,12-15,Moderate
+Tapovan,Thursday,15-18,Moderate
+Tapovan,Thursday,18-21,Very Low
+Tapovan,Thursday,21-24,High
+Tapovan,Friday,00-03,Low
+Tapovan,Friday,03-06,Very Low
+Tapovan,Friday,06-09,Low
+Tapovan,Friday,09-12,High
+Tapovan,Friday,12-15,Moderate
+Tapovan,Friday,15-18,Moderate
+Tapovan,Friday,18-21,Low
+Tapovan,Friday,21-24,High
+Tapovan,Saturday,00-03,Very Low
+Tapovan,Saturday,03-06,Very Low
+Tapovan,Saturday,06-09,Very Low
+Tapovan,Saturday,09-12,Very High
+Tapovan,Saturday,12-15,Moderate
+Tapovan,Saturday,15-18,Moderate
+Tapovan,Saturday,18-21,Low
+Tapovan,Saturday,21-24,Moderate
+Tapovan,Sunday,00-03,Moderate
+Tapovan,Sunday,03-06,Very Low
+Tapovan,Sunday,06-09,Low
+Tapovan,Sunday,09-12,High
+Tapovan,Sunday,12-15,Low
+Tapovan,Sunday,15-18,Moderate
+Tapovan,Sunday,18-21,Very Low
+Tapovan,Sunday,21-24,High
+Shalimar,Monday,00-03,Low
+Shalimar,Monday,03-06,Low
+Shalimar,Monday,06-09,Very Low
+Shalimar,Monday,09-12,High
+Shalimar,Monday,12-15,High
+Shalimar,Monday,15-18,Low
+Shalimar,Monday,18-21,Very Low
+Shalimar,Monday,21-24,Moderate
+Shalimar,Tuesday,00-03,Low
+Shalimar,Tuesday,03-06,Very Low
+Shalimar,Tuesday,06-09,Very Low
+Shalimar,Tuesday,09-12,Moderate
+Shalimar,Tuesday,12-15,High
+Shalimar,Tuesday,15-18,Low
+Shalimar,Tuesday,18-21,Moderate
+Shalimar,Tuesday,21-24,High
+Shalimar,Wednesday,00-03,Low
+Shalimar,Wednesday,03-06,Very Low
+Shalimar,Wednesday,06-09,Low
+Shalimar,Wednesday,09-12,High
+Shalimar,Wednesday,12-15,Moderate
+Shalimar,Wednesday,15-18,High
+Shalimar,Wednesday,18-21,Low
+Shalimar,Wednesday,21-24,Very High
+Shalimar,Thursday,00-03,Low
+Shalimar,Thursday,03-06,Low
+Shalimar,Thursday,06-09,Very Low
+Shalimar,Thursday,09-12,High
+Shalimar,Thursday,12-15,Moderate
+Shalimar,Thursday,15-18,Moderate
+Shalimar,Thursday,18-21,Low
+Shalimar,Thursday,21-24,High
+Shalimar,Friday,00-03,Very Low
+Shalimar,Friday,03-06,Very Low
+Shalimar,Friday,06-09,Very Low
+Shalimar,Friday,09-12,High
+Shalimar,Friday,12-15,Low
+Shalimar,Friday,15-18,Low
+Shalimar,Friday,18-21,Low
+Shalimar,Friday,21-24,High
+Shalimar,Saturday,00-03,Moderate
+Shalimar,Saturday,03-06,Very Low
+Shalimar,Saturday,06-09,Low
+Shalimar,Saturday,09-12,High
+Shalimar,Saturday,12-15,Moderate
+Shalimar,Saturday,15-18,Moderate
+Shalimar,Saturday,18-21,Moderate
+Shalimar,Saturday,21-24,High
+Shalimar,Sunday,00-03,Very Low
+Shalimar,Sunday,03-06,Very Low
+Shalimar,Sunday,06-09,Very Low
+Shalimar,Sunday,09-12,High
+Shalimar,Sunday,12-15,Moderate
+Shalimar,Sunday,15-18,Moderate
+Shalimar,Sunday,18-21,Low
+Shalimar,Sunday,21-24,High
+Panchvati,Monday,00-03,Moderate
+Panchvati,Monday,03-06,Very Low
+Panchvati,Monday,06-09,Low
+Panchvati,Monday,09-12,High
+Panchvati,Monday,12-15,High
+Panchvati,Monday,15-18,Low
+Panchvati,Monday,18-21,Low
+Panchvati,Monday,21-24,Very High
+Panchvati,Tuesday,00-03,Low
+Panchvati,Tuesday,03-06,Low
+Panchvati,Tuesday,06-09,Very Low
+Panchvati,Tuesday,09-12,High
+Panchvati,Tuesday,12-15,Moderate
+Panchvati,Tuesday,15-18,Moderate
+Panchvati,Tuesday,18-21,Low
+Panchvati,Tuesday,21-24,High
+Panchvati,Wednesday,00-03,Low
+Panchvati,Wednesday,03-06,Low
+Panchvati,Wednesday,06-09,Very Low
+Panchvati,Wednesday,09-12,High
+Panchvati,Wednesday,12-15,Moderate
+Panchvati,Wednesday,15-18,Low
+Panchvati,Wednesday,18-21,Low
+Panchvati,Wednesday,21-24,Moderate
+Panchvati,Thursday,00-03,Very Low
+Panchvati,Thursday,03-06,Low
+Panchvati,Thursday,06-09,Very Low
+Panchvati,Thursday,09-12,High
+Panchvati,Thursday,12-15,High
+Panchvati,Thursday,15-18,Low
+Panchvati,Thursday,18-21,Low
+Panchvati,Thursday,21-24,High
+Panchvati,Friday,00-03,Low
+Panchvati,Friday,03-06,Very Low
+Panchvati,Friday,06-09,Low
+Panchvati,Friday,09-12,High
+Panchvati,Friday,12-15,Moderate
+Panchvati,Friday,15-18,Moderate
+Panchvati,Friday,18-21,Very Low
+Panchvati,Friday,21-24,High
+Panchvati,Saturday,00-03,Low
+Panchvati,Saturday,03-06,Very Low
+Panchvati,Saturday,06-09,Very Low
+Panchvati,Saturday,09-12,High
+Panchvati,Saturday,12-15,Moderate
+Panchvati,Saturday,15-18,Low
+Panchvati,Saturday,18-21,Low
+Panchvati,Saturday,21-24,Very High
+Panchvati,Sunday,00-03,Moderate
+Panchvati,Sunday,03-06,Very Low
+Panchvati,Sunday,06-09,Low
+Panchvati,Sunday,09-12,High
+Panchvati,Sunday,12-15,High
+Panchvati,Sunday,15-18,High
+Panchvati,Sunday,18-21,Low
+Panchvati,Sunday,21-24,High
+Ravivar,Monday,00-03,Low
+Ravivar,Monday,03-06,Low
+Ravivar,Monday,06-09,Very Low
+Ravivar,Monday,09-12,High
+Ravivar,Monday,12-15,Low
+Ravivar,Monday,15-18,Moderate
+Ravivar,Monday,18-21,Low
+Ravivar,Monday,21-24,High
+Ravivar,Tuesday,00-03,Low
+Ravivar,Tuesday,03-06,Very Low
+Ravivar,Tuesday,06-09,Low
+Ravivar,Tuesday,09-12,High
+Ravivar,Tuesday,12-15,Moderate
+Ravivar,Tuesday,15-18,High
+Ravivar,Tuesday,18-21,Low
+Ravivar,Tuesday,21-24,Very High
+Ravivar,Wednesday,00-03,Moderate
+Ravivar,Wednesday,03-06,Very Low
+Ravivar,Wednesday,06-09,Very Low
+Ravivar,Wednesday,09-12,High
+Ravivar,Wednesday,12-15,Moderate
+Ravivar,Wednesday,15-18,Moderate
+Ravivar,Wednesday,18-21,Moderate
+Ravivar,Wednesday,21-24,High
+Ravivar,Thursday,00-03,Low
+Ravivar,Thursday,03-06,Very Low
+Ravivar,Thursday,06-09,Low
+Ravivar,Thursday,09-12,High
+Ravivar,Thursday,12-15,Moderate
+Ravivar,Thursday,15-18,Moderate
+Ravivar,Thursday,18-21,Moderate
+Ravivar,Thursday,21-24,High
+Ravivar,Friday,00-03,Moderate
+Ravivar,Friday,03-06,Very Low
+Ravivar,Friday,06-09,Very Low
+Ravivar,Friday,09-12,Very High
+Ravivar,Friday,12-15,High
+Ravivar,Friday,15-18,Moderate
+Ravivar,Friday,18-21,Very Low
+Ravivar,Friday,21-24,Very High
+Ravivar,Saturday,00-03,Moderate
+Ravivar,Saturday,03-06,Very Low
+Ravivar,Saturday,06-09,Low
+Ravivar,Saturday,09-12,High
+Ravivar,Saturday,12-15,Moderate
+Ravivar,Saturday,15-18,Moderate
+Ravivar,Saturday,18-21,Moderate
+Ravivar,Saturday,21-24,High
+Ravivar,Sunday,00-03,Low
+Ravivar,Sunday,03-06,Very Low
+Ravivar,Sunday,06-09,Low
+Ravivar,Sunday,09-12,High
+Ravivar,Sunday,12-15,Moderate
+Ravivar,Sunday,15-18,Moderate
+Ravivar,Sunday,18-21,Moderate
+Ravivar,Sunday,21-24,High
+Kalaram Mandir,Monday,00-03,Low
+Kalaram Mandir,Monday,03-06,Very Low
+Kalaram Mandir,Monday,06-09,Low
+Kalaram Mandir,Monday,09-12,Very High
+Kalaram Mandir,Monday,12-15,Moderate
+Kalaram Mandir,Monday,15-18,Moderate
+Kalaram Mandir,Monday,18-21,Moderate
+Kalaram Mandir,Monday,21-24,High
+Kalaram Mandir,Tuesday,00-03,Low
+Kalaram Mandir,Tuesday,03-06,Very Low
+Kalaram Mandir,Tuesday,06-09,Very Low
+Kalaram Mandir,Tuesday,09-12,Moderate
+Kalaram Mandir,Tuesday,12-15,Moderate
+Kalaram Mandir,Tuesday,15-18,Low
+Kalaram Mandir,Tuesday,18-21,Low
+Kalaram Mandir,Tuesday,21-24,Moderate
+Kalaram Mandir,Wednesday,00-03,Low
+Kalaram Mandir,Wednesday,03-06,Very Low
+Kalaram Mandir,Wednesday,06-09,Very Low
+Kalaram Mandir,Wednesday,09-12,Moderate
+Kalaram Mandir,Wednesday,12-15,Moderate
+Kalaram Mandir,Wednesday,15-18,Moderate
+Kalaram Mandir,Wednesday,18-21,Very Low
+Kalaram Mandir,Wednesday,21-24,High
+Kalaram Mandir,Thursday,00-03,Low
+Kalaram Mandir,Thursday,03-06,Low
+Kalaram Mandir,Thursday,06-09,Very Low
+Kalaram Mandir,Thursday,09-12,High
+Kalaram Mandir,Thursday,12-15,High
+Kalaram Mandir,Thursday,15-18,Moderate
+Kalaram Mandir,Thursday,18-21,Moderate
+Kalaram Mandir,Thursday,21-24,High
+Kalaram Mandir,Friday,00-03,Very Low
+Kalaram Mandir,Friday,03-06,Very Low
+Kalaram Mandir,Friday,06-09,Very Low
+Kalaram Mandir,Friday,09-12,Very High
+Kalaram Mandir,Friday,12-15,Moderate
+Kalaram Mandir,Friday,15-18,High
+Kalaram Mandir,Friday,18-21,Low
+Kalaram Mandir,Friday,21-24,Moderate
+Kalaram Mandir,Saturday,00-03,Low
+Kalaram Mandir,Saturday,03-06,Low
+Kalaram Mandir,Saturday,06-09,Very Low
+Kalaram Mandir,Saturday,09-12,High
+Kalaram Mandir,Saturday,12-15,Moderate
+Kalaram Mandir,Saturday,15-18,High
+Kalaram Mandir,Saturday,18-21,Very Low
+Kalaram Mandir,Saturday,21-24,Moderate
+Kalaram Mandir,Sunday,00-03,Moderate
+Kalaram Mandir,Sunday,03-06,Very Low
+Kalaram Mandir,Sunday,06-09,Very Low
+Kalaram Mandir,Sunday,09-12,Very High
+Kalaram Mandir,Sunday,12-15,Low
+Kalaram Mandir,Sunday,15-18,Moderate
+Kalaram Mandir,Sunday,18-21,Moderate
+Kalaram Mandir,Sunday,21-24,High
+Nimani,Monday,00-03,Low
+Nimani,Monday,03-06,Very Low
+Nimani,Monday,06-09,Very Low
+Nimani,Monday,09-12,Low
+Nimani,Monday,12-15,Low
+Nimani,Monday,15-18,High
+Nimani,Monday,18-21,Low
+Nimani,Monday,21-24,Very Low
+Nimani,Tuesday,00-03,Moderate
+Nimani,Tuesday,03-06,Low
+Nimani,Tuesday,06-09,Low
+Nimani,Tuesday,09-12,Very Low
+Nimani,Tuesday,12-15,Low
+Nimani,Tuesday,15-18,Moderate
+Nimani,Tuesday,18-21,Low
+Nimani,Tuesday,21-24,Low
+Nimani,Wednesday,00-03,Very Low
+Nimani,Wednesday,03-06,Very Low
+Nimani,Wednesday,06-09,Low
+Nimani,Wednesday,09-12,Low
+Nimani,Wednesday,12-15,High
+Nimani,Wednesday,15-18,Moderate
+Nimani,Wednesday,18-21,Low
+Nimani,Wednesday,21-24,Low
+Nimani,Thursday,00-03,Low
+Nimani,Thursday,03-06,Very Low
+Nimani,Thursday,06-09,Very Low
+Nimani,Thursday,09-12,Low
+Nimani,Thursday,12-15,Moderate
+Nimani,Thursday,15-18,Low
+Nimani,Thursday,18-21,Low
+Nimani,Thursday,21-24,Low
+Nimani,Friday,00-03,Very Low
+Nimani,Friday,03-06,Low
+Nimani,Friday,06-09,Low
+Nimani,Friday,09-12,Moderate
+Nimani,Friday,12-15,Moderate
+Nimani,Friday,15-18,High
+Nimani,Friday,18-21,Moderate
+Nimani,Friday,21-24,Very Low
+Nimani,Saturday,00-03,Moderate
+Nimani,Saturday,03-06,Very Low
+Nimani,Saturday,06-09,Low
+Nimani,Saturday,09-12,Low
+Nimani,Saturday,12-15,Moderate
+Nimani,Saturday,15-18,High
+Nimani,Saturday,18-21,Moderate
+Nimani,Saturday,21-24,Low
+Nimani,Sunday,00-03,Low
+Nimani,Sunday,03-06,Very Low
+Nimani,Sunday,06-09,Very Low
+Nimani,Sunday,09-12,Very Low
+Nimani,Sunday,12-15,Moderate
+Nimani,Sunday,15-18,Moderate
+Nimani,Sunday,18-21,Low
+Nimani,Sunday,21-24,Very Low
+Mumbai Naka,Monday,00-03,Very Low
+Mumbai Naka,Monday,03-06,Very Low
+Mumbai Naka,Monday,06-09,Very Low
+Mumbai Naka,Monday,09-12,High
+Mumbai Naka,Monday,12-15,Moderate
+Mumbai Naka,Monday,15-18,High
+Mumbai Naka,Monday,18-21,Moderate
+Mumbai Naka,Monday,21-24,High
+Mumbai Naka,Tuesday,00-03,Low
+Mumbai Naka,Tuesday,03-06,Very Low
+Mumbai Naka,Tuesday,06-09,Very Low
+Mumbai Naka,Tuesday,09-12,High
+Mumbai Naka,Tuesday,12-15,Low
+Mumbai Naka,Tuesday,15-18,Low
+Mumbai Naka,Tuesday,18-21,Low
+Mumbai Naka,Tuesday,21-24,Very High
+Mumbai Naka,Wednesday,00-03,Very Low
+Mumbai Naka,Wednesday,03-06,Very Low
+Mumbai Naka,Wednesday,06-09,Very Low
+Mumbai Naka,Wednesday,09-12,Very High
+Mumbai Naka,Wednesday,12-15,Moderate
+Mumbai Naka,Wednesday,15-18,Moderate
+Mumbai Naka,Wednesday,18-21,Low
+Mumbai Naka,Wednesday,21-24,High
+Mumbai Naka,Thursday,00-03,Low
+Mumbai Naka,Thursday,03-06,Very Low
+Mumbai Naka,Thursday,06-09,Low
+Mumbai Naka,Thursday,09-12,High
+Mumbai Naka,Thursday,12-15,Moderate
+Mumbai Naka,Thursday,15-18,Moderate
+Mumbai Naka,Thursday,18-21,Moderate
+Mumbai Naka,Thursday,21-24,High
+Mumbai Naka,Friday,00-03,Low
+Mumbai Naka,Friday,03-06,Very Low
+Mumbai Naka,Friday,06-09,Very Low
+Mumbai Naka,Friday,09-12,Very High
+Mumbai Naka,Friday,12-15,Low
+Mumbai Naka,Friday,15-18,Moderate
+Mumbai Naka,Friday,18-21,Low
+Mumbai Naka,Friday,21-24,Moderate
+Mumbai Naka,Saturday,00-03,Very Low
+Mumbai Naka,Saturday,03-06,Very Low
+Mumbai Naka,Saturday,06-09,Very Low
+Mumbai Naka,Saturday,09-12,High
+Mumbai Naka,Saturday,12-15,Moderate
+Mumbai Naka,Saturday,15-18,Moderate
+Mumbai Naka,Saturday,18-21,Moderate
+Mumbai Naka,Saturday,21-24,Moderate
+Mumbai Naka,Sunday,00-03,Low
+Mumbai Naka,Sunday,03-06,Very Low
+Mumbai Naka,Sunday,06-09,Low
+Mumbai Naka,Sunday,09-12,Moderate
+Mumbai Naka,Sunday,12-15,Low
+Mumbai Naka,Sunday,15-18,High
+Mumbai Naka,Sunday,18-21,Low
+Mumbai Naka,Sunday,21-24,Moderate
+Gangaapur Road,Monday,00-03,Moderate
+Gangaapur Road,Monday,03-06,Very Low
+Gangaapur Road,Monday,06-09,Very Low
+Gangaapur Road,Monday,09-12,Moderate
+Gangaapur Road,Monday,12-15,Moderate
+Gangaapur Road,Monday,15-18,Moderate
+Gangaapur Road,Monday,18-21,Moderate
+Gangaapur Road,Monday,21-24,Very High
+Gangaapur Road,Tuesday,00-03,Moderate
+Gangaapur Road,Tuesday,03-06,Low
+Gangaapur Road,Tuesday,06-09,Low
+Gangaapur Road,Tuesday,09-12,Very High
+Gangaapur Road,Tuesday,12-15,High
+Gangaapur Road,Tuesday,15-18,Moderate
+Gangaapur Road,Tuesday,18-21,Low
+Gangaapur Road,Tuesday,21-24,High
+Gangaapur Road,Wednesday,00-03,Low
+Gangaapur Road,Wednesday,03-06,Very Low
+Gangaapur Road,Wednesday,06-09,Low
+Gangaapur Road,Wednesday,09-12,High
+Gangaapur Road,Wednesday,12-15,Low
+Gangaapur Road,Wednesday,15-18,Moderate
+Gangaapur Road,Wednesday,18-21,Very Low
+Gangaapur Road,Wednesday,21-24,Very High
+Gangaapur Road,Thursday,00-03,Moderate
+Gangaapur Road,Thursday,03-06,Low
+Gangaapur Road,Thursday,06-09,Low
+Gangaapur Road,Thursday,09-12,High
+Gangaapur Road,Thursday,12-15,High
+Gangaapur Road,Thursday,15-18,Moderate
+Gangaapur Road,Thursday,18-21,Low
+Gangaapur Road,Thursday,21-24,Moderate
+Gangaapur Road,Friday,00-03,Low
+Gangaapur Road,Friday,03-06,Low
+Gangaapur Road,Friday,06-09,Very Low
+Gangaapur Road,Friday,09-12,High
+Gangaapur Road,Friday,12-15,Moderate
+Gangaapur Road,Friday,15-18,Moderate
+Gangaapur Road,Friday,18-21,Low
+Gangaapur Road,Friday,21-24,High
+Gangaapur Road,Saturday,00-03,Moderate
+Gangaapur Road,Saturday,03-06,Very Low
+Gangaapur Road,Saturday,06-09,Very Low
+Gangaapur Road,Saturday,09-12,Moderate
+Gangaapur Road,Saturday,12-15,Moderate
+Gangaapur Road,Saturday,15-18,Low
+Gangaapur Road,Saturday,18-21,Low
+Gangaapur Road,Saturday,21-24,Very High
+Gangaapur Road,Sunday,00-03,Low
+Gangaapur Road,Sunday,03-06,Very Low
+Gangaapur Road,Sunday,06-09,Very Low
+Gangaapur Road,Sunday,09-12,High
+Gangaapur Road,Sunday,12-15,Moderate
+Gangaapur Road,Sunday,15-18,Moderate
+Gangaapur Road,Sunday,18-21,Low
+Gangaapur Road,Sunday,21-24,Very High
+Ashok Stambh,Monday,00-03,Low
+Ashok Stambh,Monday,03-06,Very Low
+Ashok Stambh,Monday,06-09,Very Low
+Ashok Stambh,Monday,09-12,Very High
+Ashok Stambh,Monday,12-15,Moderate
+Ashok Stambh,Monday,15-18,Moderate
+Ashok Stambh,Monday,18-21,Low
+Ashok Stambh,Monday,21-24,High
+Ashok Stambh,Tuesday,00-03,Moderate
+Ashok Stambh,Tuesday,03-06,Very Low
+Ashok Stambh,Tuesday,06-09,Very Low
+Ashok Stambh,Tuesday,09-12,Moderate
+Ashok Stambh,Tuesday,12-15,High
+Ashok Stambh,Tuesday,15-18,Low
+Ashok Stambh,Tuesday,18-21,Moderate
+Ashok Stambh,Tuesday,21-24,High
+Ashok Stambh,Wednesday,00-03,Moderate
+Ashok Stambh,Wednesday,03-06,Very Low
+Ashok Stambh,Wednesday,06-09,Low
+Ashok Stambh,Wednesday,09-12,Moderate
+Ashok Stambh,Wednesday,12-15,Moderate
+Ashok Stambh,Wednesday,15-18,High
+Ashok Stambh,Wednesday,18-21,Low
+Ashok Stambh,Wednesday,21-24,High
+Ashok Stambh,Thursday,00-03,Low
+Ashok Stambh,Thursday,03-06,Low
+Ashok Stambh,Thursday,06-09,Very Low
+Ashok Stambh,Thursday,09-12,High
+Ashok Stambh,Thursday,12-15,Low
+Ashok Stambh,Thursday,15-18,Moderate
+Ashok Stambh,Thursday,18-21,Moderate
+Ashok Stambh,Thursday,21-24,High
+Ashok Stambh,Friday,00-03,Very Low
+Ashok Stambh,Friday,03-06,Very Low
+Ashok Stambh,Friday,06-09,Very Low
+Ashok Stambh,Friday,09-12,High
+Ashok Stambh,Friday,12-15,Moderate
+Ashok Stambh,Friday,15-18,Moderate
+Ashok Stambh,Friday,18-21,Low
+Ashok Stambh,Friday,21-24,High
+Ashok Stambh,Saturday,00-03,Very Low
+Ashok Stambh,Saturday,03-06,Low
+Ashok Stambh,Saturday,06-09,Very Low
+Ashok Stambh,Saturday,09-12,High
+Ashok Stambh,Saturday,12-15,Low
+Ashok Stambh,Saturday,15-18,Moderate
+Ashok Stambh,Saturday,18-21,Moderate
+Ashok Stambh,Saturday,21-24,High
+Ashok Stambh,Sunday,00-03,Very Low
+Ashok Stambh,Sunday,03-06,Low
+Ashok Stambh,Sunday,06-09,Very Low
+Ashok Stambh,Sunday,09-12,High
+Ashok Stambh,Sunday,12-15,Moderate
+Ashok Stambh,Sunday,15-18,High
+Ashok Stambh,Sunday,18-21,Very Low
+Ashok Stambh,Sunday,21-24,High
+Adgaon Naka,Monday,00-03,Moderate
+Adgaon Naka,Monday,03-06,Very Low
+Adgaon Naka,Monday,06-09,Low
+Adgaon Naka,Monday,09-12,High
+Adgaon Naka,Monday,12-15,Moderate
+Adgaon Naka,Monday,15-18,High
+Adgaon Naka,Monday,18-21,Low
+Adgaon Naka,Monday,21-24,High
+Adgaon Naka,Tuesday,00-03,Low
+Adgaon Naka,Tuesday,03-06,Low
+Adgaon Naka,Tuesday,06-09,Very Low
+Adgaon Naka,Tuesday,09-12,Very High
+Adgaon Naka,Tuesday,12-15,Moderate
+Adgaon Naka,Tuesday,15-18,Moderate
+Adgaon Naka,Tuesday,18-21,Moderate
+Adgaon Naka,Tuesday,21-24,Very High
+Adgaon Naka,Wednesday,00-03,Low
+Adgaon Naka,Wednesday,03-06,Very Low
+Adgaon Naka,Wednesday,06-09,Very Low
+Adgaon Naka,Wednesday,09-12,High
+Adgaon Naka,Wednesday,12-15,Moderate
+Adgaon Naka,Wednesday,15-18,Moderate
+Adgaon Naka,Wednesday,18-21,Very Low
+Adgaon Naka,Wednesday,21-24,High
+Adgaon Naka,Thursday,00-03,Low
+Adgaon Naka,Thursday,03-06,Low
+Adgaon Naka,Thursday,06-09,Very Low
+Adgaon Naka,Thursday,09-12,High
+Adgaon Naka,Thursday,12-15,Moderate
+Adgaon Naka,Thursday,15-18,Moderate
+Adgaon Naka,Thursday,18-21,Low
+Adgaon Naka,Thursday,21-24,High
+Adgaon Naka,Friday,00-03,Low
+Adgaon Naka,Friday,03-06,Very Low
+Adgaon Naka,Friday,06-09,Very Low
+Adgaon Naka,Friday,09-12,High
+Adgaon Naka,Friday,12-15,Low
+Adgaon Naka,Friday,15-18,High
+Adgaon Naka,Friday,18-21,Moderate
+Adgaon Naka,Friday,21-24,High
+Adgaon Naka,Saturday,00-03,Low
+Adgaon Naka,Saturday,03-06,Very Low
+Adgaon Naka,Saturday,06-09,Very Low
+Adgaon Naka,Saturday,09-12,High
+Adgaon Naka,Saturday,12-15,Moderate
+Adgaon Naka,Saturday,15-18,Moderate
+Adgaon Naka,Saturday,18-21,Moderate
+Adgaon Naka,Saturday,21-24,Very High
+Adgaon Naka,Sunday,00-03,Low
+Adgaon Naka,Sunday,03-06,Low
+Adgaon Naka,Sunday,06-09,Low
+Adgaon Naka,Sunday,09-12,Moderate
+Adgaon Naka,Sunday,12-15,Moderate
+Adgaon Naka,Sunday,15-18,High
+Adgaon Naka,Sunday,18-21,Low
+Adgaon Naka,Sunday,21-24,Moderate
+CBS,Monday,00-03,Low
+CBS,Monday,03-06,Very Low
+CBS,Monday,06-09,Very Low
+CBS,Monday,09-12,High
+CBS,Monday,12-15,Low
+CBS,Monday,15-18,Moderate
+CBS,Monday,18-21,Moderate
+CBS,Monday,21-24,High
+CBS,Tuesday,00-03,Very Low
+CBS,Tuesday,03-06,Very Low
+CBS,Tuesday,06-09,Very Low
+CBS,Tuesday,09-12,Moderate
+CBS,Tuesday,12-15,Moderate
+CBS,Tuesday,15-18,High
+CBS,Tuesday,18-21,Low
+CBS,Tuesday,21-24,High
+CBS,Wednesday,00-03,Moderate
+CBS,Wednesday,03-06,Very Low
+CBS,Wednesday,06-09,Low
+CBS,Wednesday,09-12,High
+CBS,Wednesday,12-15,Moderate
+CBS,Wednesday,15-18,Moderate
+CBS,Wednesday,18-21,Very Low
+CBS,Wednesday,21-24,Very High
+CBS,Thursday,00-03,Low
+CBS,Thursday,03-06,Very Low
+CBS,Thursday,06-09,Very Low
+CBS,Thursday,09-12,High
+CBS,Thursday,12-15,Moderate
+CBS,Thursday,15-18,Moderate
+CBS,Thursday,18-21,Moderate
+CBS,Thursday,21-24,Very High
+CBS,Friday,00-03,Low
+CBS,Friday,03-06,Very Low
+CBS,Friday,06-09,Low
+CBS,Friday,09-12,High
+CBS,Friday,12-15,Low
+CBS,Friday,15-18,Moderate
+CBS,Friday,18-21,Very Low
+CBS,Friday,21-24,High
+CBS,Saturday,00-03,Low
+CBS,Saturday,03-06,Very Low
+CBS,Saturday,06-09,Very Low
+CBS,Saturday,09-12,High
+CBS,Saturday,12-15,Moderate
+CBS,Saturday,15-18,Moderate
+CBS,Saturday,18-21,Very Low
+CBS,Saturday,21-24,High
+CBS,Sunday,00-03,Moderate
+CBS,Sunday,03-06,Low
+CBS,Sunday,06-09,Very Low
+CBS,Sunday,09-12,High
+CBS,Sunday,12-15,Low
+CBS,Sunday,15-18,Moderate
+CBS,Sunday,18-21,Low
+CBS,Sunday,21-24,Very High
+Trimbakeshwar Road,Monday,00-03,Low
+Trimbakeshwar Road,Monday,03-06,Low
+Trimbakeshwar Road,Monday,06-09,Very Low
+Trimbakeshwar Road,Monday,09-12,Very High
+Trimbakeshwar Road,Monday,12-15,Moderate
+Trimbakeshwar Road,Monday,15-18,Moderate
+Trimbakeshwar Road,Monday,18-21,Low
+Trimbakeshwar Road,Monday,21-24,High
+Trimbakeshwar Road,Tuesday,00-03,Low
+Trimbakeshwar Road,Tuesday,03-06,Very Low
+Trimbakeshwar Road,Tuesday,06-09,Low
+Trimbakeshwar Road,Tuesday,09-12,Moderate
+Trimbakeshwar Road,Tuesday,12-15,Moderate
+Trimbakeshwar Road,Tuesday,15-18,Moderate
+Trimbakeshwar Road,Tuesday,18-21,Moderate
+Trimbakeshwar Road,Tuesday,21-24,High
+Trimbakeshwar Road,Wednesday,00-03,Moderate
+Trimbakeshwar Road,Wednesday,03-06,Low
+Trimbakeshwar Road,Wednesday,06-09,Low
+Trimbakeshwar Road,Wednesday,09-12,High
+Trimbakeshwar Road,Wednesday,12-15,Moderate
+Trimbakeshwar Road,Wednesday,15-18,High
+Trimbakeshwar Road,Wednesday,18-21,Moderate
+Trimbakeshwar Road,Wednesday,21-24,High
+Trimbakeshwar Road,Thursday,00-03,Very Low
+Trimbakeshwar Road,Thursday,03-06,Very Low
+Trimbakeshwar Road,Thursday,06-09,Low
+Trimbakeshwar Road,Thursday,09-12,High
+Trimbakeshwar Road,Thursday,12-15,Moderate
+Trimbakeshwar Road,Thursday,15-18,High
+Trimbakeshwar Road,Thursday,18-21,Very Low
+Trimbakeshwar Road,Thursday,21-24,Very High
+Trimbakeshwar Road,Friday,00-03,Low
+Trimbakeshwar Road,Friday,03-06,Very Low
+Trimbakeshwar Road,Friday,06-09,Low
+Trimbakeshwar Road,Friday,09-12,Moderate
+Trimbakeshwar Road,Friday,12-15,Moderate
+Trimbakeshwar Road,Friday,15-18,Moderate
+Trimbakeshwar Road,Friday,18-21,Low
+Trimbakeshwar Road,Friday,21-24,High
+Trimbakeshwar Road,Saturday,00-03,Moderate
+Trimbakeshwar Road,Saturday,03-06,Very Low
+Trimbakeshwar Road,Saturday,06-09,Very Low
+Trimbakeshwar Road,Saturday,09-12,Moderate
+Trimbakeshwar Road,Saturday,12-15,Moderate
+Trimbakeshwar Road,Saturday,15-18,High
+Trimbakeshwar Road,Saturday,18-21,Very Low
+Trimbakeshwar Road,Saturday,21-24,High
+Trimbakeshwar Road,Sunday,00-03,Very Low
+Trimbakeshwar Road,Sunday,03-06,Very Low
+Trimbakeshwar Road,Sunday,06-09,Low
+Trimbakeshwar Road,Sunday,09-12,Very High
+Trimbakeshwar Road,Sunday,12-15,High
+Trimbakeshwar Road,Sunday,15-18,Moderate
+Trimbakeshwar Road,Sunday,18-21,Low
+Trimbakeshwar Road,Sunday,21-24,High
+Trimbakeshwar,Monday,00-03,Low
+Trimbakeshwar,Monday,03-06,Low
+Trimbakeshwar,Monday,06-09,Very Low
+Trimbakeshwar,Monday,09-12,High
+Trimbakeshwar,Monday,12-15,Moderate
+Trimbakeshwar,Monday,15-18,Moderate
+Trimbakeshwar,Monday,18-21,Moderate
+Trimbakeshwar,Monday,21-24,High
+Trimbakeshwar,Tuesday,00-03,Very Low
+Trimbakeshwar,Tuesday,03-06,Low
+Trimbakeshwar,Tuesday,06-09,Very Low
+Trimbakeshwar,Tuesday,09-12,High
+Trimbakeshwar,Tuesday,12-15,Low
+Trimbakeshwar,Tuesday,15-18,Moderate
+Trimbakeshwar,Tuesday,18-21,Low
+Trimbakeshwar,Tuesday,21-24,High
+Trimbakeshwar,Wednesday,00-03,Low
+Trimbakeshwar,Wednesday,03-06,Very Low
+Trimbakeshwar,Wednesday,06-09,Very Low
+Trimbakeshwar,Wednesday,09-12,High
+Trimbakeshwar,Wednesday,12-15,Moderate
+Trimbakeshwar,Wednesday,15-18,Moderate
+Trimbakeshwar,Wednesday,18-21,Low
+Trimbakeshwar,Wednesday,21-24,High
+Trimbakeshwar,Thursday,00-03,Low
+Trimbakeshwar,Thursday,03-06,Very Low
+Trimbakeshwar,Thursday,06-09,Very Low
+Trimbakeshwar,Thursday,09-12,Very High
+Trimbakeshwar,Thursday,12-15,Moderate
+Trimbakeshwar,Thursday,15-18,High
+Trimbakeshwar,Thursday,18-21,Very Low
+Trimbakeshwar,Thursday,21-24,Moderate
+Trimbakeshwar,Friday,00-03,Moderate
+Trimbakeshwar,Friday,03-06,Very Low
+Trimbakeshwar,Friday,06-09,Very Low
+Trimbakeshwar,Friday,09-12,High
+Trimbakeshwar,Friday,12-15,High
+Trimbakeshwar,Friday,15-18,Moderate
+Trimbakeshwar,Friday,18-21,Moderate
+Trimbakeshwar,Friday,21-24,Very High
+Trimbakeshwar,Saturday,00-03,Very Low
+Trimbakeshwar,Saturday,03-06,Low
+Trimbakeshwar,Saturday,06-09,Very Low
+Trimbakeshwar,Saturday,09-12,High
+Trimbakeshwar,Saturday,12-15,Low
+Trimbakeshwar,Saturday,15-18,Moderate
+Trimbakeshwar,Saturday,18-21,Low
+Trimbakeshwar,Saturday,21-24,High
+Trimbakeshwar,Sunday,00-03,Low
+Trimbakeshwar,Sunday,03-06,Low
+Trimbakeshwar,Sunday,06-09,Very Low
+Trimbakeshwar,Sunday,09-12,High
+Trimbakeshwar,Sunday,12-15,Moderate
+Trimbakeshwar,Sunday,15-18,Moderate
+Trimbakeshwar,Sunday,18-21,Low
+Trimbakeshwar,Sunday,21-24,Moderate
+Other,Monday,00-03,Low
+Other,Monday,03-06,Very Low
+Other,Monday,06-09,Very Low
+Other,Monday,09-12,Very Low
+Other,Monday,12-15,Moderate
+Other,Monday,15-18,Low
+Other,Monday,18-21,Very Low
+Other,Monday,21-24,Low
+Other,Tuesday,00-03,Very Low
+Other,Tuesday,03-06,Very Low
+Other,Tuesday,06-09,Very Low
+Other,Tuesday,09-12,Low
+Other,Tuesday,12-15,Moderate
+Other,Tuesday,15-18,Moderate
+Other,Tuesday,18-21,Low
+Other,Tuesday,21-24,Low
+Other,Wednesday,00-03,Low
+Other,Wednesday,03-06,Very Low
+Other,Wednesday,06-09,Very Low
+Other,Wednesday,09-12,Moderate
+Other,Wednesday,12-15,Very Low
+Other,Wednesday,15-18,Low
+Other,Wednesday,18-21,Low
+Other,Wednesday,21-24,Moderate
+Other,Thursday,00-03,Low
+Other,Thursday,03-06,Low
+Other,Thursday,06-09,Very Low
+Other,Thursday,09-12,Low
+Other,Thursday,12-15,Very Low
+Other,Thursday,15-18,Low
+Other,Thursday,18-21,Moderate
+Other,Thursday,21-24,Moderate
+Other,Friday,00-03,Low
+Other,Friday,03-06,Very Low
+Other,Friday,06-09,Very Low
+Other,Friday,09-12,Low
+Other,Friday,12-15,Low
+Other,Friday,15-18,Low
+Other,Friday,18-21,Low
+Other,Friday,21-24,Low
+Other,Saturday,00-03,Low
+Other,Saturday,03-06,Low
+Other,Saturday,06-09,Very Low
+Other,Saturday,09-12,Low
+Other,Saturday,12-15,Low
+Other,Saturday,15-18,Very Low
+Other,Saturday,18-21,Moderate
+Other,Saturday,21-24,Low
+Other,Sunday,00-03,Low
+Other,Sunday,03-06,Very Low
+Other,Sunday,06-09,Very Low
+Other,Sunday,09-12,Low
+Other,Sunday,12-15,Very Low
+Other,Sunday,15-18,Low
+Other,Sunday,18-21,Moderate
+Other,Sunday,21-24,Very Low
+Nasik Road Railway Station,Monday,00-03,Low
+Nasik Road Railway Station,Monday,03-06,Very Low
+Nasik Road Railway Station,Monday,06-09,Very Low
+Nasik Road Railway Station,Monday,09-12,High
+Nasik Road Railway Station,Monday,12-15,Moderate
+Nasik Road Railway Station,Monday,15-18,Moderate
+Nasik Road Railway Station,Monday,18-21,Very Low
+Nasik Road Railway Station,Monday,21-24,High
+Nasik Road Railway Station,Tuesday,00-03,Low
+Nasik Road Railway Station,Tuesday,03-06,Very Low
+Nasik Road Railway Station,Tuesday,06-09,Low
+Nasik Road Railway Station,Tuesday,09-12,High
+Nasik Road Railway Station,Tuesday,12-15,Moderate
+Nasik Road Railway Station,Tuesday,15-18,Low
+Nasik Road Railway Station,Tuesday,18-21,Low
+Nasik Road Railway Station,Tuesday,21-24,High
+Nasik Road Railway Station,Wednesday,00-03,Low
+Nasik Road Railway Station,Wednesday,03-06,Very Low
+Nasik Road Railway Station,Wednesday,06-09,Low
+Nasik Road Railway Station,Wednesday,09-12,Very High
+Nasik Road Railway Station,Wednesday,12-15,High
+Nasik Road Railway Station,Wednesday,15-18,High
+Nasik Road Railway Station,Wednesday,18-21,Very Low
+Nasik Road Railway Station,Wednesday,21-24,Very High
+Nasik Road Railway Station,Thursday,00-03,Low
+Nasik Road Railway Station,Thursday,03-06,Low
+Nasik Road Railway Station,Thursday,06-09,Very Low
+Nasik Road Railway Station,Thursday,09-12,High
+Nasik Road Railway Station,Thursday,12-15,Moderate
+Nasik Road Railway Station,Thursday,15-18,Moderate
+Nasik Road Railway Station,Thursday,18-21,Very Low
+Nasik Road Railway Station,Thursday,21-24,Very High
+Nasik Road Railway Station,Friday,00-03,Moderate
+Nasik Road Railway Station,Friday,03-06,Very Low
+Nasik Road Railway Station,Friday,06-09,Very Low
+Nasik Road Railway Station,Friday,09-12,Very High
+Nasik Road Railway Station,Friday,12-15,Moderate
+Nasik Road Railway Station,Friday,15-18,High
+Nasik Road Railway Station,Friday,18-21,Low
+Nasik Road Railway Station,Friday,21-24,High
+Nasik Road Railway Station,Saturday,00-03,Low
+Nasik Road Railway Station,Saturday,03-06,Very Low
+Nasik Road Railway Station,Saturday,06-09,Very Low
+Nasik Road Railway Station,Saturday,09-12,High
+Nasik Road Railway Station,Saturday,12-15,Moderate
+Nasik Road Railway Station,Saturday,15-18,Moderate
+Nasik Road Railway Station,Saturday,18-21,Very Low
+Nasik Road Railway Station,Saturday,21-24,High
+Nasik Road Railway Station,Sunday,00-03,Low
+Nasik Road Railway Station,Sunday,03-06,Very Low
+Nasik Road Railway Station,Sunday,06-09,Low
+Nasik Road Railway Station,Sunday,09-12,Moderate
+Nasik Road Railway Station,Sunday,12-15,Moderate
+Nasik Road Railway Station,Sunday,15-18,Low
+Nasik Road Railway Station,Sunday,18-21,Very Low
+Nasik Road Railway Station,Sunday,21-24,Moderate
+Dwarka,Monday,00-03,Very Low
+Dwarka,Monday,03-06,Low
+Dwarka,Monday,06-09,Low
+Dwarka,Monday,09-12,High
+Dwarka,Monday,12-15,High
+Dwarka,Monday,15-18,Low
+Dwarka,Monday,18-21,Very Low
+Dwarka,Monday,21-24,High
+Dwarka,Tuesday,00-03,Low
+Dwarka,Tuesday,03-06,Very Low
+Dwarka,Tuesday,06-09,Very Low
+Dwarka,Tuesday,09-12,High
+Dwarka,Tuesday,12-15,Moderate
+Dwarka,Tuesday,15-18,High
+Dwarka,Tuesday,18-21,Moderate
+Dwarka,Tuesday,21-24,High
+Dwarka,Wednesday,00-03,Low
+Dwarka,Wednesday,03-06,Very Low
+Dwarka,Wednesday,06-09,Low
+Dwarka,Wednesday,09-12,Very High
+Dwarka,Wednesday,12-15,Low
+Dwarka,Wednesday,15-18,Moderate
+Dwarka,Wednesday,18-21,Very Low
+Dwarka,Wednesday,21-24,High
+Dwarka,Thursday,00-03,Low
+Dwarka,Thursday,03-06,Very Low
+Dwarka,Thursday,06-09,Very Low
+Dwarka,Thursday,09-12,Very High
+Dwarka,Thursday,12-15,Moderate
+Dwarka,Thursday,15-18,Moderate
+Dwarka,Thursday,18-21,Very Low
+Dwarka,Thursday,21-24,High
+Dwarka,Friday,00-03,Low
+Dwarka,Friday,03-06,Low
+Dwarka,Friday,06-09,Very Low
+Dwarka,Friday,09-12,Moderate
+Dwarka,Friday,12-15,Moderate
+Dwarka,Friday,15-18,Moderate
+Dwarka,Friday,18-21,Low
+Dwarka,Friday,21-24,Very High
+Dwarka,Saturday,00-03,Very Low
+Dwarka,Saturday,03-06,Very Low
+Dwarka,Saturday,06-09,Low
+Dwarka,Saturday,09-12,High
+Dwarka,Saturday,12-15,Low
+Dwarka,Saturday,15-18,High
+Dwarka,Saturday,18-21,Low
+Dwarka,Saturday,21-24,Very High
+Dwarka,Sunday,00-03,Low
+Dwarka,Sunday,03-06,Low
+Dwarka,Sunday,06-09,Very Low
+Dwarka,Sunday,09-12,Very High
+Dwarka,Sunday,12-15,Moderate
+Dwarka,Sunday,15-18,Moderate
+Dwarka,Sunday,18-21,Moderate
+Dwarka,Sunday,21-24,High
+Tapovan,Monday,00-03,Low
+Tapovan,Monday,03-06,Very Low
+Tapovan,Monday,06-09,Very Low
+Tapovan,Monday,09-12,High
+Tapovan,Monday,12-15,High
+Tapovan,Monday,15-18,Moderate
+Tapovan,Monday,18-21,Very Low
+Tapovan,Monday,21-24,High
+Tapovan,Tuesday,00-03,Very Low
+Tapovan,Tuesday,03-06,Very Low
+Tapovan,Tuesday,06-09,Very Low
+Tapovan,Tuesday,09-12,High
+Tapovan,Tuesday,12-15,High
+Tapovan,Tuesday,15-18,Moderate
+Tapovan,Tuesday,18-21,Low
+Tapovan,Tuesday,21-24,High
+Tapovan,Wednesday,00-03,Low
+Tapovan,Wednesday,03-06,Very Low
+Tapovan,Wednesday,06-09,Very Low
+Tapovan,Wednesday,09-12,High
+Tapovan,Wednesday,12-15,Moderate
+Tapovan,Wednesday,15-18,High
+Tapovan,Wednesday,18-21,Moderate
+Tapovan,Wednesday,21-24,Very High
+Tapovan,Thursday,00-03,Low
+Tapovan,Thursday,03-06,Very Low
+Tapovan,Thursday,06-09,Very Low
+Tapovan,Thursday,09-12,High
+Tapovan,Thursday,12-15,Moderate
+Tapovan,Thursday,15-18,Moderate
+Tapovan,Thursday,18-21,Moderate
+Tapovan,Thursday,21-24,High
+Tapovan,Friday,00-03,Low
+Tapovan,Friday,03-06,Very Low
+Tapovan,Friday,06-09,Very Low
+Tapovan,Friday,09-12,Very High
+Tapovan,Friday,12-15,Moderate
+Tapovan,Friday,15-18,Moderate
+Tapovan,Friday,18-21,Low
+Tapovan,Friday,21-24,Very High
+Tapovan,Saturday,00-03,Very Low
+Tapovan,Saturday,03-06,Very Low
+Tapovan,Saturday,06-09,Very Low
+Tapovan,Saturday,09-12,High
+Tapovan,Saturday,12-15,Moderate
+Tapovan,Saturday,15-18,Low
+Tapovan,Saturday,18-21,Low
+Tapovan,Saturday,21-24,High
+Tapovan,Sunday,00-03,Low
+Tapovan,Sunday,03-06,Low
+Tapovan,Sunday,06-09,Very Low
+Tapovan,Sunday,09-12,High
+Tapovan,Sunday,12-15,Low
+Tapovan,Sunday,15-18,High
+Tapovan,Sunday,18-21,Low
+Tapovan,Sunday,21-24,High
+Shalimar,Monday,00-03,Very Low
+Shalimar,Monday,03-06,Low
+Shalimar,Monday,06-09,Very Low
+Shalimar,Monday,09-12,High
+Shalimar,Monday,12-15,Low
+Shalimar,Monday,15-18,Low
+Shalimar,Monday,18-21,Low
+Shalimar,Monday,21-24,Very High
+Shalimar,Tuesday,00-03,Low
+Shalimar,Tuesday,03-06,Very Low
+Shalimar,Tuesday,06-09,Very Low
+Shalimar,Tuesday,09-12,High
+Shalimar,Tuesday,12-15,Moderate
+Shalimar,Tuesday,15-18,Moderate
+Shalimar,Tuesday,18-21,Low
+Shalimar,Tuesday,21-24,Moderate
+Shalimar,Wednesday,00-03,Low
+Shalimar,Wednesday,03-06,Very Low
+Shalimar,Wednesday,06-09,Very Low
+Shalimar,Wednesday,09-12,High
+Shalimar,Wednesday,12-15,Low
+Shalimar,Wednesday,15-18,Moderate
+Shalimar,Wednesday,18-21,Moderate
+Shalimar,Wednesday,21-24,Moderate
+Shalimar,Thursday,00-03,Moderate
+Shalimar,Thursday,03-06,Very Low
+Shalimar,Thursday,06-09,Very Low
+Shalimar,Thursday,09-12,Moderate
+Shalimar,Thursday,12-15,Moderate
+Shalimar,Thursday,15-18,Moderate
+Shalimar,Thursday,18-21,Very Low
+Shalimar,Thursday,21-24,Very High
+Shalimar,Friday,00-03,Low
+Shalimar,Friday,03-06,Low
+Shalimar,Friday,06-09,Very Low
+Shalimar,Friday,09-12,High
+Shalimar,Friday,12-15,Moderate
+Shalimar,Friday,15-18,Low
+Shalimar,Friday,18-21,Low
+Shalimar,Friday,21-24,Moderate
+Shalimar,Saturday,00-03,Low
+Shalimar,Saturday,03-06,Very Low
+Shalimar,Saturday,06-09,Low
+Shalimar,Saturday,09-12,High
+Shalimar,Saturday,12-15,Moderate
+Shalimar,Saturday,15-18,Low
+Shalimar,Saturday,18-21,Low
+Shalimar,Saturday,21-24,High
+Shalimar,Sunday,00-03,Low
+Shalimar,Sunday,03-06,Very Low
+Shalimar,Sunday,06-09,Low
+Shalimar,Sunday,09-12,Moderate
+Shalimar,Sunday,12-15,Moderate
+Shalimar,Sunday,15-18,High
+Shalimar,Sunday,18-21,Very Low
+Shalimar,Sunday,21-24,High
+Panchvati,Monday,00-03,Very Low
+Panchvati,Monday,03-06,Low
+Panchvati,Monday,06-09,Low
+Panchvati,Monday,09-12,High
+Panchvati,Monday,12-15,Moderate
+Panchvati,Monday,15-18,Moderate
+Panchvati,Monday,18-21,Moderate
+Panchvati,Monday,21-24,High
+Panchvati,Tuesday,00-03,Very Low
+Panchvati,Tuesday,03-06,Low
+Panchvati,Tuesday,06-09,Very Low
+Panchvati,Tuesday,09-12,Very High
+Panchvati,Tuesday,12-15,Moderate
+Panchvati,Tuesday,15-18,Moderate
+Panchvati,Tuesday,18-21,Low
+Panchvati,Tuesday,21-24,High
+Panchvati,Wednesday,00-03,Low
+Panchvati,Wednesday,03-06,Very Low
+Panchvati,Wednesday,06-09,Very Low
+Panchvati,Wednesday,09-12,High
+Panchvati,Wednesday,12-15,High
+Panchvati,Wednesday,15-18,High
+Panchvati,Wednesday,18-21,Low
+Panchvati,Wednesday,21-24,High
+Panchvati,Thursday,00-03,Moderate
+Panchvati,Thursday,03-06,Low
+Panchvati,Thursday,06-09,Low
+Panchvati,Thursday,09-12,High
+Panchvati,Thursday,12-15,Moderate
+Panchvati,Thursday,15-18,Moderate
+Panchvati,Thursday,18-21,Low
+Panchvati,Thursday,21-24,High
+Panchvati,Friday,00-03,Low
+Panchvati,Friday,03-06,Very Low
+Panchvati,Friday,06-09,Very Low
+Panchvati,Friday,09-12,Very High
+Panchvati,Friday,12-15,Moderate
+Panchvati,Friday,15-18,Moderate
+Panchvati,Friday,18-21,Low
+Panchvati,Friday,21-24,Moderate
+Panchvati,Saturday,00-03,Very Low
+Panchvati,Saturday,03-06,Very Low
+Panchvati,Saturday,06-09,Very Low
+Panchvati,Saturday,09-12,Very High
+Panchvati,Saturday,12-15,Moderate
+Panchvati,Saturday,15-18,Moderate
+Panchvati,Saturday,18-21,Low
+Panchvati,Saturday,21-24,Very High
+Panchvati,Sunday,00-03,Low
+Panchvati,Sunday,03-06,Very Low
+Panchvati,Sunday,06-09,Very Low
+Panchvati,Sunday,09-12,High
+Panchvati,Sunday,12-15,Moderate
+Panchvati,Sunday,15-18,High
+Panchvati,Sunday,18-21,Very Low
+Panchvati,Sunday,21-24,High
+Ravivar,Monday,00-03,Low
+Ravivar,Monday,03-06,Very Low
+Ravivar,Monday,06-09,Very Low
+Ravivar,Monday,09-12,High
+Ravivar,Monday,12-15,Moderate
+Ravivar,Monday,15-18,Moderate
+Ravivar,Monday,18-21,Low
+Ravivar,Monday,21-24,Moderate
+Ravivar,Tuesday,00-03,Very Low
+Ravivar,Tuesday,03-06,Very Low
+Ravivar,Tuesday,06-09,Very Low
+Ravivar,Tuesday,09-12,High
+Ravivar,Tuesday,12-15,High
+Ravivar,Tuesday,15-18,Low
+Ravivar,Tuesday,18-21,Low
+Ravivar,Tuesday,21-24,Moderate
+Ravivar,Wednesday,00-03,Low
+Ravivar,Wednesday,03-06,Very Low
+Ravivar,Wednesday,06-09,Very Low
+Ravivar,Wednesday,09-12,Very High
+Ravivar,Wednesday,12-15,Moderate
+Ravivar,Wednesday,15-18,Moderate
+Ravivar,Wednesday,18-21,Low
+Ravivar,Wednesday,21-24,High
+Ravivar,Thursday,00-03,Low
+Ravivar,Thursday,03-06,Low
+Ravivar,Thursday,06-09,Very Low
+Ravivar,Thursday,09-12,Moderate
+Ravivar,Thursday,12-15,Moderate
+Ravivar,Thursday,15-18,Moderate
+Ravivar,Thursday,18-21,Low
+Ravivar,Thursday,21-24,High
+Ravivar,Friday,00-03,Low
+Ravivar,Friday,03-06,Low
+Ravivar,Friday,06-09,Low
+Ravivar,Friday,09-12,High
+Ravivar,Friday,12-15,Low
+Ravivar,Friday,15-18,Moderate
+Ravivar,Friday,18-21,Low
+Ravivar,Friday,21-24,High
+Ravivar,Saturday,00-03,Low
+Ravivar,Saturday,03-06,Low
+Ravivar,Saturday,06-09,Very Low
+Ravivar,Saturday,09-12,Moderate
+Ravivar,Saturday,12-15,Moderate
+Ravivar,Saturday,15-18,Moderate
+Ravivar,Saturday,18-21,Moderate
+Ravivar,Saturday,21-24,High
+Ravivar,Sunday,00-03,Moderate
+Ravivar,Sunday,03-06,Very Low
+Ravivar,Sunday,06-09,Very Low
+Ravivar,Sunday,09-12,Very High
+Ravivar,Sunday,12-15,Moderate
+Ravivar,Sunday,15-18,High
+Ravivar,Sunday,18-21,Low
+Ravivar,Sunday,21-24,High
+Kalaram Mandir,Monday,00-03,Low
+Kalaram Mandir,Monday,03-06,Very Low
+Kalaram Mandir,Monday,06-09,Very Low
+Kalaram Mandir,Monday,09-12,High
+Kalaram Mandir,Monday,12-15,Moderate
+Kalaram Mandir,Monday,15-18,Moderate
+Kalaram Mandir,Monday,18-21,Moderate
+Kalaram Mandir,Monday,21-24,High
+Kalaram Mandir,Tuesday,00-03,Low
+Kalaram Mandir,Tuesday,03-06,Very Low
+Kalaram Mandir,Tuesday,06-09,Very Low
+Kalaram Mandir,Tuesday,09-12,Very High
+Kalaram Mandir,Tuesday,12-15,High
+Kalaram Mandir,Tuesday,15-18,Moderate
+Kalaram Mandir,Tuesday,18-21,Low
+Kalaram Mandir,Tuesday,21-24,High
+Kalaram Mandir,Wednesday,00-03,Low
+Kalaram Mandir,Wednesday,03-06,Low
+Kalaram Mandir,Wednesday,06-09,Very Low
+Kalaram Mandir,Wednesday,09-12,High
+Kalaram Mandir,Wednesday,12-15,Moderate
+Kalaram Mandir,Wednesday,15-18,Moderate
+Kalaram Mandir,Wednesday,18-21,Very Low
+Kalaram Mandir,Wednesday,21-24,Moderate
+Kalaram Mandir,Thursday,00-03,Very Low
+Kalaram Mandir,Thursday,03-06,Low
+Kalaram Mandir,Thursday,06-09,Very Low
+Kalaram Mandir,Thursday,09-12,High
+Kalaram Mandir,Thursday,12-15,Low
+Kalaram Mandir,Thursday,15-18,Moderate
+Kalaram Mandir,Thursday,18-21,Very Low
+Kalaram Mandir,Thursday,21-24,High
+Kalaram Mandir,Friday,00-03,Very Low
+Kalaram Mandir,Friday,03-06,Low
+Kalaram Mandir,Friday,06-09,Low
+Kalaram Mandir,Friday,09-12,High
+Kalaram Mandir,Friday,12-15,Moderate
+Kalaram Mandir,Friday,15-18,Moderate
+Kalaram Mandir,Friday,18-21,Low
+Kalaram Mandir,Friday,21-24,High
+Kalaram Mandir,Saturday,00-03,Low
+Kalaram Mandir,Saturday,03-06,Very Low
+Kalaram Mandir,Saturday,06-09,Low
+Kalaram Mandir,Saturday,09-12,Very High
+Kalaram Mandir,Saturday,12-15,Moderate
+Kalaram Mandir,Saturday,15-18,Low
+Kalaram Mandir,Saturday,18-21,Low
+Kalaram Mandir,Saturday,21-24,Moderate
+Kalaram Mandir,Sunday,00-03,Low
+Kalaram Mandir,Sunday,03-06,Very Low
+Kalaram Mandir,Sunday,06-09,Very Low
+Kalaram Mandir,Sunday,09-12,High
+Kalaram Mandir,Sunday,12-15,Moderate
+Kalaram Mandir,Sunday,15-18,High
+Kalaram Mandir,Sunday,18-21,Low
+Kalaram Mandir,Sunday,21-24,High
+Nimani,Monday,00-03,Very Low
+Nimani,Monday,03-06,Very Low
+Nimani,Monday,06-09,Very Low
+Nimani,Monday,09-12,Low
+Nimani,Monday,12-15,Moderate
+Nimani,Monday,15-18,Moderate
+Nimani,Monday,18-21,Low
+Nimani,Monday,21-24,Very Low
+Nimani,Tuesday,00-03,Low
+Nimani,Tuesday,03-06,Very Low
+Nimani,Tuesday,06-09,Low
+Nimani,Tuesday,09-12,Low
+Nimani,Tuesday,12-15,Moderate
+Nimani,Tuesday,15-18,Moderate
+Nimani,Tuesday,18-21,Low
+Nimani,Tuesday,21-24,Low
+Nimani,Wednesday,00-03,Low
+Nimani,Wednesday,03-06,Very Low
+Nimani,Wednesday,06-09,Low
+Nimani,Wednesday,09-12,Low
+Nimani,Wednesday,12-15,Moderate
+Nimani,Wednesday,15-18,Moderate
+Nimani,Wednesday,18-21,Low
+Nimani,Wednesday,21-24,Very Low
+Nimani,Thursday,00-03,Moderate
+Nimani,Thursday,03-06,Very Low
+Nimani,Thursday,06-09,Very Low
+Nimani,Thursday,09-12,Low
+Nimani,Thursday,12-15,Low
+Nimani,Thursday,15-18,Moderate
+Nimani,Thursday,18-21,Low
+Nimani,Thursday,21-24,Very Low
+Nimani,Friday,00-03,Low
+Nimani,Friday,03-06,Low
+Nimani,Friday,06-09,Very Low
+Nimani,Friday,09-12,Moderate
+Nimani,Friday,12-15,High
+Nimani,Friday,15-18,Moderate
+Nimani,Friday,18-21,Low
+Nimani,Friday,21-24,Moderate
+Nimani,Saturday,00-03,Very Low
+Nimani,Saturday,03-06,Very Low
+Nimani,Saturday,06-09,Very Low
+Nimani,Saturday,09-12,Moderate
+Nimani,Saturday,12-15,High
+Nimani,Saturday,15-18,Moderate
+Nimani,Saturday,18-21,Low
+Nimani,Saturday,21-24,Very Low
+Nimani,Sunday,00-03,Low
+Nimani,Sunday,03-06,Very Low
+Nimani,Sunday,06-09,Very Low
+Nimani,Sunday,09-12,Very Low
+Nimani,Sunday,12-15,Low
+Nimani,Sunday,15-18,High
+Nimani,Sunday,18-21,Moderate
+Nimani,Sunday,21-24,Low
+Mumbai Naka,Monday,00-03,Low
+Mumbai Naka,Monday,03-06,Very Low
+Mumbai Naka,Monday,06-09,Very Low
+Mumbai Naka,Monday,09-12,Moderate
+Mumbai Naka,Monday,12-15,Moderate
+Mumbai Naka,Monday,15-18,Low
+Mumbai Naka,Monday,18-21,Moderate
+Mumbai Naka,Monday,21-24,High
+Mumbai Naka,Tuesday,00-03,Low
+Mumbai Naka,Tuesday,03-06,Very Low
+Mumbai Naka,Tuesday,06-09,Very Low
+Mumbai Naka,Tuesday,09-12,High
+Mumbai Naka,Tuesday,12-15,Moderate
+Mumbai Naka,Tuesday,15-18,Moderate
+Mumbai Naka,Tuesday,18-21,Low
+Mumbai Naka,Tuesday,21-24,Very High
+Mumbai Naka,Wednesday,00-03,Low
+Mumbai Naka,Wednesday,03-06,Very Low
+Mumbai Naka,Wednesday,06-09,Low
+Mumbai Naka,Wednesday,09-12,Moderate
+Mumbai Naka,Wednesday,12-15,Moderate
+Mumbai Naka,Wednesday,15-18,Moderate
+Mumbai Naka,Wednesday,18-21,Moderate
+Mumbai Naka,Wednesday,21-24,High
+Mumbai Naka,Thursday,00-03,Low
+Mumbai Naka,Thursday,03-06,Very Low
+Mumbai Naka,Thursday,06-09,Very Low
+Mumbai Naka,Thursday,09-12,High
+Mumbai Naka,Thursday,12-15,Low
+Mumbai Naka,Thursday,15-18,Moderate
+Mumbai Naka,Thursday,18-21,Very Low
+Mumbai Naka,Thursday,21-24,Moderate
+Mumbai Naka,Friday,00-03,Low
+Mumbai Naka,Friday,03-06,Very Low
+Mumbai Naka,Friday,06-09,Very Low
+Mumbai Naka,Friday,09-12,Moderate
+Mumbai Naka,Friday,12-15,Low
+Mumbai Naka,Friday,15-18,Moderate
+Mumbai Naka,Friday,18-21,Very Low
+Mumbai Naka,Friday,21-24,High
+Mumbai Naka,Saturday,00-03,Low
+Mumbai Naka,Saturday,03-06,Low
+Mumbai Naka,Saturday,06-09,Low
+Mumbai Naka,Saturday,09-12,Very High
+Mumbai Naka,Saturday,12-15,High
+Mumbai Naka,Saturday,15-18,Moderate
+Mumbai Naka,Saturday,18-21,Low
+Mumbai Naka,Saturday,21-24,Moderate
+Mumbai Naka,Sunday,00-03,Low
+Mumbai Naka,Sunday,03-06,Low
+Mumbai Naka,Sunday,06-09,Very Low
+Mumbai Naka,Sunday,09-12,High
+Mumbai Naka,Sunday,12-15,Moderate
+Mumbai Naka,Sunday,15-18,Moderate
+Mumbai Naka,Sunday,18-21,Moderate
+Mumbai Naka,Sunday,21-24,Very High
+Gangaapur Road,Monday,00-03,Very Low
+Gangaapur Road,Monday,03-06,Very Low
+Gangaapur Road,Monday,06-09,Very Low
+Gangaapur Road,Monday,09-12,High
+Gangaapur Road,Monday,12-15,Moderate
+Gangaapur Road,Monday,15-18,Moderate
+Gangaapur Road,Monday,18-21,Low
+Gangaapur Road,Monday,21-24,Moderate
+Gangaapur Road,Tuesday,00-03,Low
+Gangaapur Road,Tuesday,03-06,Very Low
+Gangaapur Road,Tuesday,06-09,Low
+Gangaapur Road,Tuesday,09-12,Very High
+Gangaapur Road,Tuesday,12-15,Low
+Gangaapur Road,Tuesday,15-18,Low
+Gangaapur Road,Tuesday,18-21,Low
+Gangaapur Road,Tuesday,21-24,Moderate
+Gangaapur Road,Wednesday,00-03,Low
+Gangaapur Road,Wednesday,03-06,Very Low
+Gangaapur Road,Wednesday,06-09,Very Low
+Gangaapur Road,Wednesday,09-12,Moderate
+Gangaapur Road,Wednesday,12-15,Moderate
+Gangaapur Road,Wednesday,15-18,Moderate
+Gangaapur Road,Wednesday,18-21,Moderate
+Gangaapur Road,Wednesday,21-24,High
+Gangaapur Road,Thursday,00-03,Low
+Gangaapur Road,Thursday,03-06,Low
+Gangaapur Road,Thursday,06-09,Low
+Gangaapur Road,Thursday,09-12,High
+Gangaapur Road,Thursday,12-15,Moderate
+Gangaapur Road,Thursday,15-18,High
+Gangaapur Road,Thursday,18-21,Low
+Gangaapur Road,Thursday,21-24,Moderate
+Gangaapur Road,Friday,00-03,Moderate
+Gangaapur Road,Friday,03-06,Very Low
+Gangaapur Road,Friday,06-09,Very Low
+Gangaapur Road,Friday,09-12,High
+Gangaapur Road,Friday,12-15,Low
+Gangaapur Road,Friday,15-18,Low
+Gangaapur Road,Friday,18-21,Very Low
+Gangaapur Road,Friday,21-24,Moderate
+Gangaapur Road,Saturday,00-03,Low
+Gangaapur Road,Saturday,03-06,Very Low
+Gangaapur Road,Saturday,06-09,Very Low
+Gangaapur Road,Saturday,09-12,High
+Gangaapur Road,Saturday,12-15,Moderate
+Gangaapur Road,Saturday,15-18,Moderate
+Gangaapur Road,Saturday,18-21,Moderate
+Gangaapur Road,Saturday,21-24,High
+Gangaapur Road,Sunday,00-03,Low
+Gangaapur Road,Sunday,03-06,Low
+Gangaapur Road,Sunday,06-09,Very Low
+Gangaapur Road,Sunday,09-12,High
+Gangaapur Road,Sunday,12-15,Moderate
+Gangaapur Road,Sunday,15-18,Low
+Gangaapur Road,Sunday,18-21,Moderate
+Gangaapur Road,Sunday,21-24,High
+Ashok Stambh,Monday,00-03,Low
+Ashok Stambh,Monday,03-06,Very Low
+Ashok Stambh,Monday,06-09,Very Low
+Ashok Stambh,Monday,09-12,Very High
+Ashok Stambh,Monday,12-15,Moderate
+Ashok Stambh,Monday,15-18,Moderate
+Ashok Stambh,Monday,18-21,Low
+Ashok Stambh,Monday,21-24,High
+Ashok Stambh,Tuesday,00-03,Low
+Ashok Stambh,Tuesday,03-06,Very Low
+Ashok Stambh,Tuesday,06-09,Very Low
+Ashok Stambh,Tuesday,09-12,High
+Ashok Stambh,Tuesday,12-15,Low
+Ashok Stambh,Tuesday,15-18,Moderate
+Ashok Stambh,Tuesday,18-21,Low
+Ashok Stambh,Tuesday,21-24,Very High
+Ashok Stambh,Wednesday,00-03,Low
+Ashok Stambh,Wednesday,03-06,Very Low
+Ashok Stambh,Wednesday,06-09,Very Low
+Ashok Stambh,Wednesday,09-12,Very High
+Ashok Stambh,Wednesday,12-15,Moderate
+Ashok Stambh,Wednesday,15-18,Moderate
+Ashok Stambh,Wednesday,18-21,Low
+Ashok Stambh,Wednesday,21-24,High
+Ashok Stambh,Thursday,00-03,Very Low
+Ashok Stambh,Thursday,03-06,Very Low
+Ashok Stambh,Thursday,06-09,Very Low
+Ashok Stambh,Thursday,09-12,Moderate
+Ashok Stambh,Thursday,12-15,Moderate
+Ashok Stambh,Thursday,15-18,Moderate
+Ashok Stambh,Thursday,18-21,Very Low
+Ashok Stambh,Thursday,21-24,Moderate
+Ashok Stambh,Friday,00-03,Moderate
+Ashok Stambh,Friday,03-06,Low
+Ashok Stambh,Friday,06-09,Very Low
+Ashok Stambh,Friday,09-12,High
+Ashok Stambh,Friday,12-15,Moderate
+Ashok Stambh,Friday,15-18,High
+Ashok Stambh,Friday,18-21,Moderate
+Ashok Stambh,Friday,21-24,High
+Ashok Stambh,Saturday,00-03,Low
+Ashok Stambh,Saturday,03-06,Very Low
+Ashok Stambh,Saturday,06-09,Very Low
+Ashok Stambh,Saturday,09-12,High
+Ashok Stambh,Saturday,12-15,Low
+Ashok Stambh,Saturday,15-18,Moderate
+Ashok Stambh,Saturday,18-21,Low
+Ashok Stambh,Saturday,21-24,Very High
+Ashok Stambh,Sunday,00-03,Moderate
+Ashok Stambh,Sunday,03-06,Very Low
+Ashok Stambh,Sunday,06-09,Low
+Ashok Stambh,Sunday,09-12,High
+Ashok Stambh,Sunday,12-15,Low
+Ashok Stambh,Sunday,15-18,Low
+Ashok Stambh,Sunday,18-21,Moderate
+Ashok Stambh,Sunday,21-24,High
+Adgaon Naka,Monday,00-03,Moderate
+Adgaon Naka,Monday,03-06,Very Low
+Adgaon Naka,Monday,06-09,Low
+Adgaon Naka,Monday,09-12,Very High
+Adgaon Naka,Monday,12-15,Moderate
+Adgaon Naka,Monday,15-18,High
+Adgaon Naka,Monday,18-21,Low
+Adgaon Naka,Monday,21-24,Moderate
+Adgaon Naka,Tuesday,00-03,Low
+Adgaon Naka,Tuesday,03-06,Very Low
+Adgaon Naka,Tuesday,06-09,Very Low
+Adgaon Naka,Tuesday,09-12,High
+Adgaon Naka,Tuesday,12-15,Moderate
+Adgaon Naka,Tuesday,15-18,High
+Adgaon Naka,Tuesday,18-21,Low
+Adgaon Naka,Tuesday,21-24,High
+Adgaon Naka,Wednesday,00-03,Moderate
+Adgaon Naka,Wednesday,03-06,Very Low
+Adgaon Naka,Wednesday,06-09,Very Low
+Adgaon Naka,Wednesday,09-12,Moderate
+Adgaon Naka,Wednesday,12-15,Moderate
+Adgaon Naka,Wednesday,15-18,Moderate
+Adgaon Naka,Wednesday,18-21,Moderate
+Adgaon Naka,Wednesday,21-24,High
+Adgaon Naka,Thursday,00-03,Low
+Adgaon Naka,Thursday,03-06,Very Low
+Adgaon Naka,Thursday,06-09,Very Low
+Adgaon Naka,Thursday,09-12,High
+Adgaon Naka,Thursday,12-15,High
+Adgaon Naka,Thursday,15-18,Moderate
+Adgaon Naka,Thursday,18-21,Low
+Adgaon Naka,Thursday,21-24,High
+Adgaon Naka,Friday,00-03,Low
+Adgaon Naka,Friday,03-06,Low
+Adgaon Naka,Friday,06-09,Very Low
+Adgaon Naka,Friday,09-12,High
+Adgaon Naka,Friday,12-15,High
+Adgaon Naka,Friday,15-18,Moderate
+Adgaon Naka,Friday,18-21,Very Low
+Adgaon Naka,Friday,21-24,Very High
+Adgaon Naka,Saturday,00-03,Low
+Adgaon Naka,Saturday,03-06,Low
+Adgaon Naka,Saturday,06-09,Very Low
+Adgaon Naka,Saturday,09-12,Moderate
+Adgaon Naka,Saturday,12-15,Low
+Adgaon Naka,Saturday,15-18,Low
+Adgaon Naka,Saturday,18-21,Moderate
+Adgaon Naka,Saturday,21-24,High
+Adgaon Naka,Sunday,00-03,Very Low
+Adgaon Naka,Sunday,03-06,Very Low
+Adgaon Naka,Sunday,06-09,Very Low
+Adgaon Naka,Sunday,09-12,Moderate
+Adgaon Naka,Sunday,12-15,High
+Adgaon Naka,Sunday,15-18,Moderate
+Adgaon Naka,Sunday,18-21,Moderate
+Adgaon Naka,Sunday,21-24,High
+CBS,Monday,00-03,Low
+CBS,Monday,03-06,Very Low
+CBS,Monday,06-09,Very Low
+CBS,Monday,09-12,Very High
+CBS,Monday,12-15,High
+CBS,Monday,15-18,Moderate
+CBS,Monday,18-21,Low
+CBS,Monday,21-24,High
+CBS,Tuesday,00-03,Low
+CBS,Tuesday,03-06,Very Low
+CBS,Tuesday,06-09,Very Low
+CBS,Tuesday,09-12,High
+CBS,Tuesday,12-15,Moderate
+CBS,Tuesday,15-18,Low
+CBS,Tuesday,18-21,Low
+CBS,Tuesday,21-24,Very High
+CBS,Wednesday,00-03,Moderate
+CBS,Wednesday,03-06,Low
+CBS,Wednesday,06-09,Very Low
+CBS,Wednesday,09-12,Moderate
+CBS,Wednesday,12-15,Moderate
+CBS,Wednesday,15-18,Moderate
+CBS,Wednesday,18-21,Low
+CBS,Wednesday,21-24,High
+CBS,Thursday,00-03,Very Low
+CBS,Thursday,03-06,Very Low
+CBS,Thursday,06-09,Very Low
+CBS,Thursday,09-12,High
+CBS,Thursday,12-15,Low
+CBS,Thursday,15-18,High
+CBS,Thursday,18-21,Moderate
+CBS,Thursday,21-24,Moderate
+CBS,Friday,00-03,Low
+CBS,Friday,03-06,Very Low
+CBS,Friday,06-09,Very Low
+CBS,Friday,09-12,High
+CBS,Friday,12-15,Low
+CBS,Friday,15-18,High
+CBS,Friday,18-21,Low
+CBS,Friday,21-24,High
+CBS,Saturday,00-03,Moderate
+CBS,Saturday,03-06,Very Low
+CBS,Saturday,06-09,Very Low
+CBS,Saturday,09-12,High
+CBS,Saturday,12-15,High
+CBS,Saturday,15-18,Moderate
+CBS,Saturday,18-21,Low
+CBS,Saturday,21-24,Very High
+CBS,Sunday,00-03,Low
+CBS,Sunday,03-06,Low
+CBS,Sunday,06-09,Low
+CBS,Sunday,09-12,Very High
+CBS,Sunday,12-15,Low
+CBS,Sunday,15-18,High
+CBS,Sunday,18-21,Low
+CBS,Sunday,21-24,Moderate
+Trimbakeshwar Road,Monday,00-03,Moderate
+Trimbakeshwar Road,Monday,03-06,Low
+Trimbakeshwar Road,Monday,06-09,Very Low
+Trimbakeshwar Road,Monday,09-12,High
+Trimbakeshwar Road,Monday,12-15,Low
+Trimbakeshwar Road,Monday,15-18,High
+Trimbakeshwar Road,Monday,18-21,Very Low
+Trimbakeshwar Road,Monday,21-24,Very High
+Trimbakeshwar Road,Tuesday,00-03,Low
+Trimbakeshwar Road,Tuesday,03-06,Very Low
+Trimbakeshwar Road,Tuesday,06-09,Very Low
+Trimbakeshwar Road,Tuesday,09-12,High
+Trimbakeshwar Road,Tuesday,12-15,Moderate
+Trimbakeshwar Road,Tuesday,15-18,Moderate
+Trimbakeshwar Road,Tuesday,18-21,Low
+Trimbakeshwar Road,Tuesday,21-24,Very High
+Trimbakeshwar Road,Wednesday,00-03,Low
+Trimbakeshwar Road,Wednesday,03-06,Low
+Trimbakeshwar Road,Wednesday,06-09,Very Low
+Trimbakeshwar Road,Wednesday,09-12,High
+Trimbakeshwar Road,Wednesday,12-15,High
+Trimbakeshwar Road,Wednesday,15-18,Moderate
+Trimbakeshwar Road,Wednesday,18-21,Low
+Trimbakeshwar Road,Wednesday,21-24,Very High
+Trimbakeshwar Road,Thursday,00-03,Moderate
+Trimbakeshwar Road,Thursday,03-06,Very Low
+Trimbakeshwar Road,Thursday,06-09,Very Low
+Trimbakeshwar Road,Thursday,09-12,Very High
+Trimbakeshwar Road,Thursday,12-15,Moderate
+Trimbakeshwar Road,Thursday,15-18,Moderate
+Trimbakeshwar Road,Thursday,18-21,Very Low
+Trimbakeshwar Road,Thursday,21-24,High
+Trimbakeshwar Road,Friday,00-03,Very Low
+Trimbakeshwar Road,Friday,03-06,Very Low
+Trimbakeshwar Road,Friday,06-09,Low
+Trimbakeshwar Road,Friday,09-12,High
+Trimbakeshwar Road,Friday,12-15,Low
+Trimbakeshwar Road,Friday,15-18,Moderate
+Trimbakeshwar Road,Friday,18-21,Low
+Trimbakeshwar Road,Friday,21-24,High
+Trimbakeshwar Road,Saturday,00-03,Low
+Trimbakeshwar Road,Saturday,03-06,Very Low
+Trimbakeshwar Road,Saturday,06-09,Very Low
+Trimbakeshwar Road,Saturday,09-12,Very High
+Trimbakeshwar Road,Saturday,12-15,Moderate
+Trimbakeshwar Road,Saturday,15-18,High
+Trimbakeshwar Road,Saturday,18-21,Very Low
+Trimbakeshwar Road,Saturday,21-24,Moderate
+Trimbakeshwar Road,Sunday,00-03,Low
+Trimbakeshwar Road,Sunday,03-06,Very Low
+Trimbakeshwar Road,Sunday,06-09,Low
+Trimbakeshwar Road,Sunday,09-12,High
+Trimbakeshwar Road,Sunday,12-15,Low
+Trimbakeshwar Road,Sunday,15-18,Moderate
+Trimbakeshwar Road,Sunday,18-21,Low
+Trimbakeshwar Road,Sunday,21-24,Moderate
+Trimbakeshwar,Monday,00-03,Very Low
+Trimbakeshwar,Monday,03-06,Very Low
+Trimbakeshwar,Monday,06-09,Very Low
+Trimbakeshwar,Monday,09-12,High
+Trimbakeshwar,Monday,12-15,Moderate
+Trimbakeshwar,Monday,15-18,Moderate
+Trimbakeshwar,Monday,18-21,Low
+Trimbakeshwar,Monday,21-24,Moderate
+Trimbakeshwar,Tuesday,00-03,Low
+Trimbakeshwar,Tuesday,03-06,Low
+Trimbakeshwar,Tuesday,06-09,Very Low
+Trimbakeshwar,Tuesday,09-12,Moderate
+Trimbakeshwar,Tuesday,12-15,Moderate
+Trimbakeshwar,Tuesday,15-18,Moderate
+Trimbakeshwar,Tuesday,18-21,Moderate
+Trimbakeshwar,Tuesday,21-24,Moderate
+Trimbakeshwar,Wednesday,00-03,Very Low
+Trimbakeshwar,Wednesday,03-06,Very Low
+Trimbakeshwar,Wednesday,06-09,Very Low
+Trimbakeshwar,Wednesday,09-12,High
+Trimbakeshwar,Wednesday,12-15,Moderate
+Trimbakeshwar,Wednesday,15-18,Moderate
+Trimbakeshwar,Wednesday,18-21,Very Low
+Trimbakeshwar,Wednesday,21-24,High
+Trimbakeshwar,Thursday,00-03,Low
+Trimbakeshwar,Thursday,03-06,Low
+Trimbakeshwar,Thursday,06-09,Low
+Trimbakeshwar,Thursday,09-12,Moderate
+Trimbakeshwar,Thursday,12-15,Low
+Trimbakeshwar,Thursday,15-18,Low
+Trimbakeshwar,Thursday,18-21,Low
+Trimbakeshwar,Thursday,21-24,High
+Trimbakeshwar,Friday,00-03,Low
+Trimbakeshwar,Friday,03-06,Low
+Trimbakeshwar,Friday,06-09,Very Low
+Trimbakeshwar,Friday,09-12,High
+Trimbakeshwar,Friday,12-15,Moderate
+Trimbakeshwar,Friday,15-18,High
+Trimbakeshwar,Friday,18-21,Low
+Trimbakeshwar,Friday,21-24,Very High
+Trimbakeshwar,Saturday,00-03,Very Low
+Trimbakeshwar,Saturday,03-06,Very Low
+Trimbakeshwar,Saturday,06-09,Very Low
+Trimbakeshwar,Saturday,09-12,High
+Trimbakeshwar,Saturday,12-15,Moderate
+Trimbakeshwar,Saturday,15-18,Moderate
+Trimbakeshwar,Saturday,18-21,Moderate
+Trimbakeshwar,Saturday,21-24,Moderate
+Trimbakeshwar,Sunday,00-03,Moderate
+Trimbakeshwar,Sunday,03-06,Low
+Trimbakeshwar,Sunday,06-09,Low
+Trimbakeshwar,Sunday,09-12,Very High
+Trimbakeshwar,Sunday,12-15,High
+Trimbakeshwar,Sunday,15-18,Moderate
+Trimbakeshwar,Sunday,18-21,Moderate
+Trimbakeshwar,Sunday,21-24,High
+Other,Monday,00-03,Moderate
+Other,Monday,03-06,Low
+Other,Monday,06-09,Very Low
+Other,Monday,09-12,Very Low
+Other,Monday,12-15,Low
+Other,Monday,15-18,Low
+Other,Monday,18-21,Very Low
+Other,Monday,21-24,Low
+Other,Tuesday,00-03,Low
+Other,Tuesday,03-06,Very Low
+Other,Tuesday,06-09,Very Low
+Other,Tuesday,09-12,Low
+Other,Tuesday,12-15,Low
+Other,Tuesday,15-18,Low
+Other,Tuesday,18-21,Low
+Other,Tuesday,21-24,Low
+Other,Wednesday,00-03,Low
+Other,Wednesday,03-06,Very Low
+Other,Wednesday,06-09,Very Low
+Other,Wednesday,09-12,Low
+Other,Wednesday,12-15,Low
+Other,Wednesday,15-18,Low
+Other,Wednesday,18-21,Moderate
+Other,Wednesday,21-24,Low
+Other,Thursday,00-03,Low
+Other,Thursday,03-06,Low
+Other,Thursday,06-09,Low
+Other,Thursday,09-12,Very Low
+Other,Thursday,12-15,Low
+Other,Thursday,15-18,Low
+Other,Thursday,18-21,Low
+Other,Thursday,21-24,Moderate
+Other,Friday,00-03,Low
+Other,Friday,03-06,Very Low
+Other,Friday,06-09,Low
+Other,Friday,09-12,Low
+Other,Friday,12-15,Low
+Other,Friday,15-18,Low
+Other,Friday,18-21,Very Low
+Other,Friday,21-24,Very Low
+Other,Saturday,00-03,Low
+Other,Saturday,03-06,Low
+Other,Saturday,06-09,Low
+Other,Saturday,09-12,Low
+Other,Saturday,12-15,Very Low
+Other,Saturday,15-18,Very Low
+Other,Saturday,18-21,Low
+Other,Saturday,21-24,Very Low
+Other,Sunday,00-03,Low
+Other,Sunday,03-06,Very Low
+Other,Sunday,06-09,Very Low
+Other,Sunday,09-12,Low
+Other,Sunday,12-15,Low
+Other,Sunday,15-18,Low
+Other,Sunday,18-21,Very Low
+Other,Sunday,21-24,Low
+Nasik Road Railway Station,Diwali,03-06,Low
+Nasik Road Railway Station,Diwali,06-09,Low
+Nasik Road Railway Station,Diwali,09-12,Moderate
+Nasik Road Railway Station,Diwali,12-15,High
+Nasik Road Railway Station,Diwali,15-18,High
+Nasik Road Railway Station,Diwali,18-21,Very High
+Nasik Road Railway Station,Diwali,21-24,Low
+Dwarka,Diwali,03-06,Low
+Dwarka,Diwali,06-09,Moderate
+Dwarka,Diwali,09-12,High
+Dwarka,Diwali,12-15,Moderate
+Dwarka,Diwali,15-18,High
+Dwarka,Diwali,18-21,Very High
+Dwarka,Diwali,21-24,Moderate
+Tapovan,Diwali,03-06,Low
+Tapovan,Diwali,06-09,Low
+Tapovan,Diwali,09-12,Moderate
+Tapovan,Diwali,12-15,Moderate
+Tapovan,Diwali,15-18,Moderate
+Tapovan,Diwali,18-21,High
+Tapovan,Diwali,21-24,Low
+Shalimar,Diwali,03-06,Low
+Shalimar,Diwali,06-09,High
+Shalimar,Diwali,09-12,Very High
+Shalimar,Diwali,12-15,Very High
+Shalimar,Diwali,15-18,Very High
+Shalimar,Diwali,18-21,High
+Shalimar,Diwali,21-24,Moderate
+Panchvati,Diwali,03-06,Moderate
+Panchvati,Diwali,06-09,Very High
+Panchvati,Diwali,09-12,Very High
+Panchvati,Diwali,12-15,Very High
+Panchvati,Diwali,15-18,Very High
+Panchvati,Diwali,18-21,Very High
+Panchvati,Diwali,21-24,High
+Ravivar,Diwali,03-06,Moderate
+Ravivar,Diwali,06-09,High
+Ravivar,Diwali,09-12,Moderate
+Ravivar,Diwali,12-15,Moderate
+Ravivar,Diwali,15-18,High
+Ravivar,Diwali,18-21,High
+Ravivar,Diwali,21-24,Moderate
+Kalaram Mandir,Diwali,03-06,Low
+Kalaram Mandir,Diwali,06-09,High
+Kalaram Mandir,Diwali,09-12,Moderate
+Kalaram Mandir,Diwali,12-15,Low
+Kalaram Mandir,Diwali,15-18,High
+Kalaram Mandir,Diwali,18-21,High
+Kalaram Mandir,Diwali,21-24,Moderate
+Nimani,Diwali,03-06,Low
+Nimani,Diwali,06-09,Moderate
+Nimani,Diwali,09-12,Moderate
+Nimani,Diwali,12-15,High
+Nimani,Diwali,15-18,High
+Nimani,Diwali,18-21,High
+Nimani,Diwali,21-24,Moderate
+Mumbai Naka,Diwali,03-06,Moderate
+Mumbai Naka,Diwali,06-09,Moderate
+Mumbai Naka,Diwali,09-12,Moderate
+Mumbai Naka,Diwali,12-15,Moderate
+Mumbai Naka,Diwali,15-18,High
+Mumbai Naka,Diwali,18-21,High
+Mumbai Naka,Diwali,21-24,Moderate
+Gangaapur Road,Diwali,03-06,Low
+Gangaapur Road,Diwali,06-09,High
+Gangaapur Road,Diwali,09-12,Moderate
+Gangaapur Road,Diwali,12-15,High
+Gangaapur Road,Diwali,15-18,High
+Gangaapur Road,Diwali,18-21,High
+Gangaapur Road,Diwali,21-24,Moderate
+Ashok Stambh,Diwali,03-06,Moderate
+Ashok Stambh,Diwali,06-09,High
+Ashok Stambh,Diwali,09-12,High
+Ashok Stambh,Diwali,12-15,Moderate
+Ashok Stambh,Diwali,15-18,High
+Ashok Stambh,Diwali,18-21,Moderate
+Ashok Stambh,Diwali,21-24,Moderate
+Adgaon Naka,Diwali,03-06,Low
+Adgaon Naka,Diwali,06-09,Moderate
+Adgaon Naka,Diwali,09-12,Moderate
+Adgaon Naka,Diwali,12-15,Moderate
+Adgaon Naka,Diwali,15-18,Moderate
+Adgaon Naka,Diwali,18-21,High
+Adgaon Naka,Diwali,21-24,High
+CBS,Diwali,03-06,Moderate
+CBS,Diwali,06-09,High
+CBS,Diwali,09-12,High
+CBS,Diwali,12-15,Moderate
+CBS,Diwali,15-18,Very High
+CBS,Diwali,18-21,Very High
+CBS,Diwali,21-24,High
+Trimbakeshwar Road,Diwali,03-06,High
+Trimbakeshwar Road,Diwali,06-09,High
+Trimbakeshwar Road,Diwali,09-12,High
+Trimbakeshwar Road,Diwali,12-15,Very High
+Trimbakeshwar Road,Diwali,15-18,Very High
+Trimbakeshwar Road,Diwali,18-21,Very High
+Trimbakeshwar Road,Diwali,21-24,High
+Trimbakeshwar,Diwali,03-06,High
+Trimbakeshwar,Diwali,06-09,Very High
+Trimbakeshwar,Diwali,09-12,Very High
+Trimbakeshwar,Diwali,12-15,High
+Trimbakeshwar,Diwali,15-18,High
+Trimbakeshwar,Diwali,18-21,Very High
+Trimbakeshwar,Diwali,21-24,High
+Other,Diwali,03-06,Low
+Other,Diwali,06-09,Moderate
+Other,Diwali,09-12,High
+Other,Diwali,12-15,High
+Other,Diwali,15-18,Very High
+Other,Diwali,18-21,High
+Other,Diwali,21-24,Moderate
+Nasik Road Railway Station,Ganesh_Utsav,03-06,Moderate
+Nasik Road Railway Station,Ganesh_Utsav,06-09,Moderate
+Nasik Road Railway Station,Ganesh_Utsav,09-12,High
+Nasik Road Railway Station,Ganesh_Utsav,12-15,High
+Nasik Road Railway Station,Ganesh_Utsav,15-18,Very High
+Nasik Road Railway Station,Ganesh_Utsav,18-21,Very High
+Nasik Road Railway Station,Ganesh_Utsav,21-24,High
+Dwarka,Ganesh_Utsav,03-06,Moderate
+Dwarka,Ganesh_Utsav,06-09,Moderate
+Dwarka,Ganesh_Utsav,09-12,High
+Dwarka,Ganesh_Utsav,12-15,High
+Dwarka,Ganesh_Utsav,15-18,Very High
+Dwarka,Ganesh_Utsav,18-21,Very High
+Dwarka,Ganesh_Utsav,21-24,High
+Tapovan,Ganesh_Utsav,03-06,Moderate
+Tapovan,Ganesh_Utsav,06-09,Moderate
+Tapovan,Ganesh_Utsav,09-12,High
+Tapovan,Ganesh_Utsav,12-15,High
+Tapovan,Ganesh_Utsav,15-18,High
+Tapovan,Ganesh_Utsav,18-21,Very High
+Tapovan,Ganesh_Utsav,21-24,High
+Shalimar,Ganesh_Utsav,03-06,Moderate
+Shalimar,Ganesh_Utsav,06-09,High
+Shalimar,Ganesh_Utsav,09-12,High
+Shalimar,Ganesh_Utsav,12-15,High
+Shalimar,Ganesh_Utsav,15-18,Very High
+Shalimar,Ganesh_Utsav,18-21,Very High
+Shalimar,Ganesh_Utsav,21-24,High
+Panchvati,Ganesh_Utsav,03-06,High
+Panchvati,Ganesh_Utsav,06-09,High
+Panchvati,Ganesh_Utsav,09-12,High
+Panchvati,Ganesh_Utsav,12-15,Very High
+Panchvati,Ganesh_Utsav,15-18,Very High
+Panchvati,Ganesh_Utsav,18-21,Very High
+Panchvati,Ganesh_Utsav,21-24,High
+Ravivar,Ganesh_Utsav,03-06,Moderate
+Ravivar,Ganesh_Utsav,06-09,Moderate
+Ravivar,Ganesh_Utsav,09-12,High
+Ravivar,Ganesh_Utsav,12-15,High
+Ravivar,Ganesh_Utsav,15-18,Very High
+Ravivar,Ganesh_Utsav,18-21,Very High
+Ravivar,Ganesh_Utsav,21-24,High
+Kalaram Mandir,Ganesh_Utsav,03-06,High
+Kalaram Mandir,Ganesh_Utsav,06-09,High
+Kalaram Mandir,Ganesh_Utsav,09-12,Very High
+Kalaram Mandir,Ganesh_Utsav,12-15,High
+Kalaram Mandir,Ganesh_Utsav,15-18,Very High
+Kalaram Mandir,Ganesh_Utsav,18-21,Very High
+Kalaram Mandir,Ganesh_Utsav,21-24,High
+Nimani,Ganesh_Utsav,03-06,Moderate
+Nimani,Ganesh_Utsav,06-09,Moderate
+Nimani,Ganesh_Utsav,09-12,High
+Nimani,Ganesh_Utsav,12-15,High
+Nimani,Ganesh_Utsav,15-18,High
+Nimani,Ganesh_Utsav,18-21,Very High
+Nimani,Ganesh_Utsav,21-24,High
+Mumbai Naka,Ganesh_Utsav,03-06,Moderate
+Mumbai Naka,Ganesh_Utsav,06-09,Moderate
+Mumbai Naka,Ganesh_Utsav,09-12,High
+Mumbai Naka,Ganesh_Utsav,12-15,High
+Mumbai Naka,Ganesh_Utsav,15-18,Very High
+Mumbai Naka,Ganesh_Utsav,18-21,Very High
+Mumbai Naka,Ganesh_Utsav,21-24,High
+Gangaapur Road,Ganesh_Utsav,03-06,Low
+Gangaapur Road,Ganesh_Utsav,06-09,Moderate
+Gangaapur Road,Ganesh_Utsav,09-12,Moderate
+Gangaapur Road,Ganesh_Utsav,12-15,High
+Gangaapur Road,Ganesh_Utsav,15-18,High
+Gangaapur Road,Ganesh_Utsav,18-21,High
+Gangaapur Road,Ganesh_Utsav,21-24,Moderate
+Ashok Stambh,Ganesh_Utsav,03-06,Moderate
+Ashok Stambh,Ganesh_Utsav,06-09,High
+Ashok Stambh,Ganesh_Utsav,09-12,High
+Ashok Stambh,Ganesh_Utsav,12-15,High
+Ashok Stambh,Ganesh_Utsav,15-18,Very High
+Ashok Stambh,Ganesh_Utsav,18-21,Very High
+Ashok Stambh,Ganesh_Utsav,21-24,High
+Adgaon Naka,Ganesh_Utsav,03-06,Low
+Adgaon Naka,Ganesh_Utsav,06-09,Moderate
+Adgaon Naka,Ganesh_Utsav,09-12,Moderate
+Adgaon Naka,Ganesh_Utsav,12-15,High
+Adgaon Naka,Ganesh_Utsav,15-18,High
+Adgaon Naka,Ganesh_Utsav,18-21,Very High
+Adgaon Naka,Ganesh_Utsav,21-24,Moderate
+CBS,Ganesh_Utsav,03-06,Moderate
+CBS,Ganesh_Utsav,06-09,High
+CBS,Ganesh_Utsav,09-12,High
+CBS,Ganesh_Utsav,12-15,High
+CBS,Ganesh_Utsav,15-18,Very High
+CBS,Ganesh_Utsav,18-21,Very High
+CBS,Ganesh_Utsav,21-24,High
+Trimbakeshwar Road,Ganesh_Utsav,03-06,Moderate
+Trimbakeshwar Road,Ganesh_Utsav,06-09,Moderate
+Trimbakeshwar Road,Ganesh_Utsav,09-12,High
+Trimbakeshwar Road,Ganesh_Utsav,12-15,High
+Trimbakeshwar Road,Ganesh_Utsav,15-18,High
+Trimbakeshwar Road,Ganesh_Utsav,18-21,High
+Trimbakeshwar Road,Ganesh_Utsav,21-24,Moderate
+Trimbakeshwar,Ganesh_Utsav,03-06,High
+Trimbakeshwar,Ganesh_Utsav,06-09,Very High
+Trimbakeshwar,Ganesh_Utsav,09-12,Very High
+Trimbakeshwar,Ganesh_Utsav,12-15,High
+Trimbakeshwar,Ganesh_Utsav,15-18,Very High
+Trimbakeshwar,Ganesh_Utsav,18-21,Very High
+Trimbakeshwar,Ganesh_Utsav,21-24,High
+Other,Ganesh_Utsav,03-06,Low
+Other,Ganesh_Utsav,06-09,Moderate
+Other,Ganesh_Utsav,09-12,Moderate
+Other,Ganesh_Utsav,12-15,Moderate
+Other,Ganesh_Utsav,15-18,High
+Other,Ganesh_Utsav,18-21,High
+Other,Ganesh_Utsav,21-24,Moderate
+Nasik Road Railway Station,Mahashivratri,03-06,High
+Nasik Road Railway Station,Mahashivratri,06-09,High
+Nasik Road Railway Station,Mahashivratri,09-12,Moderate
+Nasik Road Railway Station,Mahashivratri,12-15,Moderate
+Nasik Road Railway Station,Mahashivratri,15-18,High
+Nasik Road Railway Station,Mahashivratri,18-21,Very High
+Nasik Road Railway Station,Mahashivratri,21-24,Very High
+Dwarka,Mahashivratri,03-06,High
+Dwarka,Mahashivratri,06-09,High
+Dwarka,Mahashivratri,09-12,Moderate
+Dwarka,Mahashivratri,12-15,Moderate
+Dwarka,Mahashivratri,15-18,High
+Dwarka,Mahashivratri,18-21,Very High
+Dwarka,Mahashivratri,21-24,Very High
+Tapovan,Mahashivratri,03-06,High
+Tapovan,Mahashivratri,06-09,High
+Tapovan,Mahashivratri,09-12,Moderate
+Tapovan,Mahashivratri,12-15,Moderate
+Tapovan,Mahashivratri,15-18,High
+Tapovan,Mahashivratri,18-21,Very High
+Tapovan,Mahashivratri,21-24,Very High
+Shalimar,Mahashivratri,03-06,High
+Shalimar,Mahashivratri,06-09,High
+Shalimar,Mahashivratri,09-12,High
+Shalimar,Mahashivratri,12-15,Moderate
+Shalimar,Mahashivratri,15-18,High
+Shalimar,Mahashivratri,18-21,Very High
+Shalimar,Mahashivratri,21-24,Very High
+Panchvati,Mahashivratri,03-06,Very High
+Panchvati,Mahashivratri,06-09,Very High
+Panchvati,Mahashivratri,09-12,High
+Panchvati,Mahashivratri,12-15,High
+Panchvati,Mahashivratri,15-18,Very High
+Panchvati,Mahashivratri,18-21,Very High
+Panchvati,Mahashivratri,21-24,Very High
+Ravivar,Mahashivratri,03-06,High
+Ravivar,Mahashivratri,06-09,High
+Ravivar,Mahashivratri,09-12,Moderate
+Ravivar,Mahashivratri,12-15,Moderate
+Ravivar,Mahashivratri,15-18,High
+Ravivar,Mahashivratri,18-21,Very High
+Ravivar,Mahashivratri,21-24,Very High
+Kalaram Mandir,Mahashivratri,03-06,Very High
+Kalaram Mandir,Mahashivratri,06-09,Very High
+Kalaram Mandir,Mahashivratri,09-12,High
+Kalaram Mandir,Mahashivratri,12-15,High
+Kalaram Mandir,Mahashivratri,15-18,Very High
+Kalaram Mandir,Mahashivratri,18-21,Very High
+Kalaram Mandir,Mahashivratri,21-24,Very High
+Nimani,Mahashivratri,03-06,High
+Nimani,Mahashivratri,06-09,High
+Nimani,Mahashivratri,09-12,Moderate
+Nimani,Mahashivratri,12-15,Moderate
+Nimani,Mahashivratri,15-18,High
+Nimani,Mahashivratri,18-21,Very High
+Nimani,Mahashivratri,21-24,High
+Mumbai Naka,Mahashivratri,03-06,High
+Mumbai Naka,Mahashivratri,06-09,High
+Mumbai Naka,Mahashivratri,09-12,Moderate
+Mumbai Naka,Mahashivratri,12-15,Moderate
+Mumbai Naka,Mahashivratri,15-18,High
+Mumbai Naka,Mahashivratri,18-21,Very High
+Mumbai Naka,Mahashivratri,21-24,Very High
+Gangaapur Road,Mahashivratri,03-06,Moderate
+Gangaapur Road,Mahashivratri,06-09,Moderate
+Gangaapur Road,Mahashivratri,09-12,Moderate
+Gangaapur Road,Mahashivratri,12-15,Moderate
+Gangaapur Road,Mahashivratri,15-18,High
+Gangaapur Road,Mahashivratri,18-21,High
+Gangaapur Road,Mahashivratri,21-24,Moderate
+Ashok Stambh,Mahashivratri,03-06,High
+Ashok Stambh,Mahashivratri,06-09,High
+Ashok Stambh,Mahashivratri,09-12,High
+Ashok Stambh,Mahashivratri,12-15,Moderate
+Ashok Stambh,Mahashivratri,15-18,High
+Ashok Stambh,Mahashivratri,18-21,Very High
+Ashok Stambh,Mahashivratri,21-24,Very High
+Adgaon Naka,Mahashivratri,03-06,Moderate
+Adgaon Naka,Mahashivratri,06-09,Moderate
+Adgaon Naka,Mahashivratri,09-12,Moderate
+Adgaon Naka,Mahashivratri,12-15,Moderate
+Adgaon Naka,Mahashivratri,15-18,High
+Adgaon Naka,Mahashivratri,18-21,High
+Adgaon Naka,Mahashivratri,21-24,Moderate
+CBS,Mahashivratri,03-06,High
+CBS,Mahashivratri,06-09,High
+CBS,Mahashivratri,09-12,High
+CBS,Mahashivratri,12-15,Moderate
+CBS,Mahashivratri,15-18,High
+CBS,Mahashivratri,18-21,Very High
+CBS,Mahashivratri,21-24,Very High
+Trimbakeshwar Road,Mahashivratri,03-06,Very High
+Trimbakeshwar Road,Mahashivratri,06-09,Very High
+Trimbakeshwar Road,Mahashivratri,09-12,High
+Trimbakeshwar Road,Mahashivratri,12-15,High
+Trimbakeshwar Road,Mahashivratri,15-18,Very High
+Trimbakeshwar Road,Mahashivratri,18-21,Very High
+Trimbakeshwar Road,Mahashivratri,21-24,Very High
+Trimbakeshwar,Mahashivratri,03-06,Very High
+Trimbakeshwar,Mahashivratri,06-09,Very High
+Trimbakeshwar,Mahashivratri,09-12,Very High
+Trimbakeshwar,Mahashivratri,12-15,Very High
+Trimbakeshwar,Mahashivratri,15-18,Very High
+Trimbakeshwar,Mahashivratri,18-21,Very High
+Trimbakeshwar,Mahashivratri,21-24,Very High
+Other,Mahashivratri,03-06,Moderate
+Other,Mahashivratri,06-09,Moderate
+Other,Mahashivratri,09-12,Moderate
+Other,Mahashivratri,12-15,Moderate
+Other,Mahashivratri,15-18,High
+Other,Mahashivratri,18-21,High
+Other,Mahashivratri,21-24,Moderate
+Nasik Road Railway Station,Shravan_Somvar,03-06,High
+Nasik Road Railway Station,Shravan_Somvar,06-09,High
+Nasik Road Railway Station,Shravan_Somvar,09-12,Moderate
+Nasik Road Railway Station,Shravan_Somvar,12-15,Moderate
+Nasik Road Railway Station,Shravan_Somvar,15-18,High
+Nasik Road Railway Station,Shravan_Somvar,18-21,High
+Nasik Road Railway Station,Shravan_Somvar,21-24,Moderate
+Dwarka,Shravan_Somvar,03-06,High
+Dwarka,Shravan_Somvar,06-09,High
+Dwarka,Shravan_Somvar,09-12,Moderate
+Dwarka,Shravan_Somvar,12-15,Moderate
+Dwarka,Shravan_Somvar,15-18,High
+Dwarka,Shravan_Somvar,18-21,High
+Dwarka,Shravan_Somvar,21-24,Moderate
+Tapovan,Shravan_Somvar,03-06,High
+Tapovan,Shravan_Somvar,06-09,High
+Tapovan,Shravan_Somvar,09-12,Moderate
+Tapovan,Shravan_Somvar,12-15,Moderate
+Tapovan,Shravan_Somvar,15-18,High
+Tapovan,Shravan_Somvar,18-21,High
+Tapovan,Shravan_Somvar,21-24,Moderate
+Shalimar,Shravan_Somvar,03-06,High
+Shalimar,Shravan_Somvar,06-09,High
+Shalimar,Shravan_Somvar,09-12,High
+Shalimar,Shravan_Somvar,12-15,Moderate
+Shalimar,Shravan_Somvar,15-18,High
+Shalimar,Shravan_Somvar,18-21,High
+Shalimar,Shravan_Somvar,21-24,Moderate
+Panchvati,Shravan_Somvar,03-06,Very High
+Panchvati,Shravan_Somvar,06-09,Very High
+Panchvati,Shravan_Somvar,09-12,High
+Panchvati,Shravan_Somvar,12-15,High
+Panchvati,Shravan_Somvar,15-18,Very High
+Panchvati,Shravan_Somvar,18-21,Very High
+Panchvati,Shravan_Somvar,21-24,High
+Ravivar,Shravan_Somvar,03-06,High
+Ravivar,Shravan_Somvar,06-09,High
+Ravivar,Shravan_Somvar,09-12,Moderate
+Ravivar,Shravan_Somvar,12-15,Moderate
+Ravivar,Shravan_Somvar,15-18,High
+Ravivar,Shravan_Somvar,18-21,High
+Ravivar,Shravan_Somvar,21-24,Moderate
+Kalaram Mandir,Shravan_Somvar,03-06,Very High
+Kalaram Mandir,Shravan_Somvar,06-09,Very High
+Kalaram Mandir,Shravan_Somvar,09-12,High
+Kalaram Mandir,Shravan_Somvar,12-15,High
+Kalaram Mandir,Shravan_Somvar,15-18,Very High
+Kalaram Mandir,Shravan_Somvar,18-21,Very High
+Kalaram Mandir,Shravan_Somvar,21-24,High
+Nimani,Shravan_Somvar,03-06,High
+Nimani,Shravan_Somvar,06-09,High
+Nimani,Shravan_Somvar,09-12,Moderate
+Nimani,Shravan_Somvar,12-15,Moderate
+Nimani,Shravan_Somvar,15-18,High
+Nimani,Shravan_Somvar,18-21,High
+Nimani,Shravan_Somvar,21-24,Moderate
+Mumbai Naka,Shravan_Somvar,03-06,High
+Mumbai Naka,Shravan_Somvar,06-09,High
+Mumbai Naka,Shravan_Somvar,09-12,Moderate
+Mumbai Naka,Shravan_Somvar,12-15,Moderate
+Mumbai Naka,Shravan_Somvar,15-18,High
+Mumbai Naka,Shravan_Somvar,18-21,High
+Mumbai Naka,Shravan_Somvar,21-24,Moderate
+Gangaapur Road,Shravan_Somvar,03-06,Moderate
+Gangaapur Road,Shravan_Somvar,06-09,Moderate
+Gangaapur Road,Shravan_Somvar,09-12,Moderate
+Gangaapur Road,Shravan_Somvar,12-15,Moderate
+Gangaapur Road,Shravan_Somvar,15-18,High
+Gangaapur Road,Shravan_Somvar,18-21,High
+Gangaapur Road,Shravan_Somvar,21-24,Moderate
+Ashok Stambh,Shravan_Somvar,03-06,High
+Ashok Stambh,Shravan_Somvar,06-09,High
+Ashok Stambh,Shravan_Somvar,09-12,High
+Ashok Stambh,Shravan_Somvar,12-15,Moderate
+Ashok Stambh,Shravan_Somvar,15-18,High
+Ashok Stambh,Shravan_Somvar,18-21,High
+Ashok Stambh,Shravan_Somvar,21-24,Moderate
+Adgaon Naka,Shravan_Somvar,03-06,Moderate
+Adgaon Naka,Shravan_Somvar,06-09,Moderate
+Adgaon Naka,Shravan_Somvar,09-12,Moderate
+Adgaon Naka,Shravan_Somvar,12-15,Moderate
+Adgaon Naka,Shravan_Somvar,15-18,High
+Adgaon Naka,Shravan_Somvar,18-21,High
+Adgaon Naka,Shravan_Somvar,21-24,Moderate
+CBS,Shravan_Somvar,03-06,High
+CBS,Shravan_Somvar,06-09,High
+CBS,Shravan_Somvar,09-12,High
+CBS,Shravan_Somvar,12-15,Moderate
+CBS,Shravan_Somvar,15-18,High
+CBS,Shravan_Somvar,18-21,High
+CBS,Shravan_Somvar,21-24,Moderate
+Trimbakeshwar Road,Shravan_Somvar,03-06,Very High
+Trimbakeshwar Road,Shravan_Somvar,06-09,Very High
+Trimbakeshwar Road,Shravan_Somvar,09-12,High
+Trimbakeshwar Road,Shravan_Somvar,12-15,High
+Trimbakeshwar Road,Shravan_Somvar,15-18,Very High
+Trimbakeshwar Road,Shravan_Somvar,18-21,Very High
+Trimbakeshwar Road,Shravan_Somvar,21-24,High
+Trimbakeshwar,Shravan_Somvar,03-06,Very High
+Trimbakeshwar,Shravan_Somvar,06-09,Very High
+Trimbakeshwar,Shravan_Somvar,09-12,Very High
+Trimbakeshwar,Shravan_Somvar,12-15,Very High
+Trimbakeshwar,Shravan_Somvar,15-18,Very High
+Trimbakeshwar,Shravan_Somvar,18-21,Very High
+Trimbakeshwar,Shravan_Somvar,21-24,Very High
+Other,Shravan_Somvar,03-06,Moderate
+Other,Shravan_Somvar,06-09,Moderate
+Other,Shravan_Somvar,09-12,Moderate
+Other,Shravan_Somvar,12-15,Moderate
+Other,Shravan_Somvar,15-18,High
+Other,Shravan_Somvar,18-21,High
+Other,Shravan_Somvar,21-24,Moderate
+Nasik Road Railway Station,Ram_Navmi,03-06,Moderate
+Nasik Road Railway Station,Ram_Navmi,06-09,High
+Nasik Road Railway Station,Ram_Navmi,09-12,High
+Nasik Road Railway Station,Ram_Navmi,12-15,Moderate
+Nasik Road Railway Station,Ram_Navmi,15-18,High
+Nasik Road Railway Station,Ram_Navmi,18-21,High
+Nasik Road Railway Station,Ram_Navmi,21-24,Moderate
+Dwarka,Ram_Navmi,03-06,Moderate
+Dwarka,Ram_Navmi,06-09,High
+Dwarka,Ram_Navmi,09-12,High
+Dwarka,Ram_Navmi,12-15,Moderate
+Dwarka,Ram_Navmi,15-18,High
+Dwarka,Ram_Navmi,18-21,High
+Dwarka,Ram_Navmi,21-24,Moderate
+Tapovan,Ram_Navmi,03-06,High
+Tapovan,Ram_Navmi,06-09,Very High
+Tapovan,Ram_Navmi,09-12,Very High
+Tapovan,Ram_Navmi,12-15,High
+Tapovan,Ram_Navmi,15-18,Very High
+Tapovan,Ram_Navmi,18-21,Very High
+Tapovan,Ram_Navmi,21-24,High
+Shalimar,Ram_Navmi,03-06,Moderate
+Shalimar,Ram_Navmi,06-09,High
+Shalimar,Ram_Navmi,09-12,High
+Shalimar,Ram_Navmi,12-15,Moderate
+Shalimar,Ram_Navmi,15-18,High
+Shalimar,Ram_Navmi,18-21,High
+Shalimar,Ram_Navmi,21-24,Moderate
+Panchvati,Ram_Navmi,03-06,Very High
+Panchvati,Ram_Navmi,06-09,Very High
+Panchvati,Ram_Navmi,09-12,Very High
+Panchvati,Ram_Navmi,12-15,High
+Panchvati,Ram_Navmi,15-18,Very High
+Panchvati,Ram_Navmi,18-21,Very High
+Panchvati,Ram_Navmi,21-24,High
+Ravivar,Ram_Navmi,03-06,High
+Ravivar,Ram_Navmi,06-09,Very High
+Ravivar,Ram_Navmi,09-12,Very High
+Ravivar,Ram_Navmi,12-15,High
+Ravivar,Ram_Navmi,15-18,Very High
+Ravivar,Ram_Navmi,18-21,Very High
+Ravivar,Ram_Navmi,21-24,High
+Kalaram Mandir,Ram_Navmi,03-06,Very High
+Kalaram Mandir,Ram_Navmi,06-09,Very High
+Kalaram Mandir,Ram_Navmi,09-12,Very High
+Kalaram Mandir,Ram_Navmi,12-15,High
+Kalaram Mandir,Ram_Navmi,15-18,Very High
+Kalaram Mandir,Ram_Navmi,18-21,Very High
+Kalaram Mandir,Ram_Navmi,21-24,High
+Nimani,Ram_Navmi,03-06,Moderate
+Nimani,Ram_Navmi,06-09,High
+Nimani,Ram_Navmi,09-12,High
+Nimani,Ram_Navmi,12-15,Moderate
+Nimani,Ram_Navmi,15-18,High
+Nimani,Ram_Navmi,18-21,High
+Nimani,Ram_Navmi,21-24,Moderate
+Mumbai Naka,Ram_Navmi,03-06,Moderate
+Mumbai Naka,Ram_Navmi,06-09,High
+Mumbai Naka,Ram_Navmi,09-12,High
+Mumbai Naka,Ram_Navmi,12-15,Moderate
+Mumbai Naka,Ram_Navmi,15-18,High
+Mumbai Naka,Ram_Navmi,18-21,High
+Mumbai Naka,Ram_Navmi,21-24,Moderate
+Gangaapur Road,Ram_Navmi,03-06,Moderate
+Gangaapur Road,Ram_Navmi,06-09,Moderate
+Gangaapur Road,Ram_Navmi,09-12,Moderate
+Gangaapur Road,Ram_Navmi,12-15,Moderate
+Gangaapur Road,Ram_Navmi,15-18,High
+Gangaapur Road,Ram_Navmi,18-21,High
+Gangaapur Road,Ram_Navmi,21-24,Moderate
+Ashok Stambh,Ram_Navmi,03-06,High
+Ashok Stambh,Ram_Navmi,06-09,High
+Ashok Stambh,Ram_Navmi,09-12,High
+Ashok Stambh,Ram_Navmi,12-15,Moderate
+Ashok Stambh,Ram_Navmi,15-18,High
+Ashok Stambh,Ram_Navmi,18-21,High
+Ashok Stambh,Ram_Navmi,21-24,Moderate
+Adgaon Naka,Ram_Navmi,03-06,Moderate
+Adgaon Naka,Ram_Navmi,06-09,Moderate
+Adgaon Naka,Ram_Navmi,09-12,Moderate
+Adgaon Naka,Ram_Navmi,12-15,Moderate
+Adgaon Naka,Ram_Navmi,15-18,High
+Adgaon Naka,Ram_Navmi,18-21,High
+Adgaon Naka,Ram_Navmi,21-24,Moderate
+CBS,Ram_Navmi,03-06,High
+CBS,Ram_Navmi,06-09,High
+CBS,Ram_Navmi,09-12,High
+CBS,Ram_Navmi,12-15,Moderate
+CBS,Ram_Navmi,15-18,High
+CBS,Ram_Navmi,18-21,High
+CBS,Ram_Navmi,21-24,Moderate
+Trimbakeshwar Road,Ram_Navmi,03-06,Very High
+Trimbakeshwar Road,Ram_Navmi,06-09,Very High
+Trimbakeshwar Road,Ram_Navmi,09-12,High
+Trimbakeshwar Road,Ram_Navmi,12-15,High
+Trimbakeshwar Road,Ram_Navmi,15-18,Very High
+Trimbakeshwar Road,Ram_Navmi,18-21,Very High
+Trimbakeshwar Road,Ram_Navmi,21-24,High
+Trimbakeshwar,Ram_Navmi,03-06,Very High
+Trimbakeshwar,Ram_Navmi,06-09,Very High
+Trimbakeshwar,Ram_Navmi,09-12,Very High
+Trimbakeshwar,Ram_Navmi,12-15,Very High
+Trimbakeshwar,Ram_Navmi,15-18,Very High
+Trimbakeshwar,Ram_Navmi,18-21,Very High
+Trimbakeshwar,Ram_Navmi,21-24,Very High
+Other,Ram_Navmi,03-06,Moderate
+Other,Ram_Navmi,06-09,Moderate
+Other,Ram_Navmi,09-12,Moderate
+Other,Ram_Navmi,12-15,Moderate
+Other,Ram_Navmi,15-18,High
+Other,Ram_Navmi,18-21,High
+Other,Ram_Navmi,21-24,Moderate
+Nasik Road Railway Station,Shahi_Snan,03-06,High
+Nasik Road Railway Station,Shahi_Snan,06-09,Very High
+Nasik Road Railway Station,Shahi_Snan,09-12,Very High
+Nasik Road Railway Station,Shahi_Snan,12-15,High
+Nasik Road Railway Station,Shahi_Snan,15-18,Very High
+Nasik Road Railway Station,Shahi_Snan,18-21,High
+Nasik Road Railway Station,Shahi_Snan,21-24,Moderate
+Dwarka,Shahi_Snan,03-06,High
+Dwarka,Shahi_Snan,06-09,Very High
+Dwarka,Shahi_Snan,09-12,Very High
+Dwarka,Shahi_Snan,12-15,High
+Dwarka,Shahi_Snan,15-18,Very High
+Dwarka,Shahi_Snan,18-21,High
+Dwarka,Shahi_Snan,21-24,Moderate
+Tapovan,Shahi_Snan,03-06,Very High
+Tapovan,Shahi_Snan,06-09,Very High
+Tapovan,Shahi_Snan,09-12,Very High
+Tapovan,Shahi_Snan,12-15,Very High
+Tapovan,Shahi_Snan,15-18,Very High
+Tapovan,Shahi_Snan,18-21,Very High
+Tapovan,Shahi_Snan,21-24,High
+Shalimar,Shahi_Snan,03-06,High
+Shalimar,Shahi_Snan,06-09,Very High
+Shalimar,Shahi_Snan,09-12,Very High
+Shalimar,Shahi_Snan,12-15,High
+Shalimar,Shahi_Snan,15-18,Very High
+Shalimar,Shahi_Snan,18-21,High
+Shalimar,Shahi_Snan,21-24,Moderate
+Panchvati,Shahi_Snan,03-06,Very High
+Panchvati,Shahi_Snan,06-09,Very High
+Panchvati,Shahi_Snan,09-12,Very High
+Panchvati,Shahi_Snan,12-15,Very High
+Panchvati,Shahi_Snan,15-18,Very High
+Panchvati,Shahi_Snan,18-21,Very High
+Panchvati,Shahi_Snan,21-24,High
+Ravivar,Shahi_Snan,03-06,Very High
+Ravivar,Shahi_Snan,06-09,Very High
+Ravivar,Shahi_Snan,09-12,Very High
+Ravivar,Shahi_Snan,12-15,High
+Ravivar,Shahi_Snan,15-18,Very High
+Ravivar,Shahi_Snan,18-21,Very High
+Ravivar,Shahi_Snan,21-24,High
+Kalaram Mandir,Shahi_Snan,03-06,Very High
+Kalaram Mandir,Shahi_Snan,06-09,Very High
+Kalaram Mandir,Shahi_Snan,09-12,Very High
+Kalaram Mandir,Shahi_Snan,12-15,Very High
+Kalaram Mandir,Shahi_Snan,15-18,Very High
+Kalaram Mandir,Shahi_Snan,18-21,Very High
+Kalaram Mandir,Shahi_Snan,21-24,High
+Nimani,Shahi_Snan,03-06,High
+Nimani,Shahi_Snan,06-09,Very High
+Nimani,Shahi_Snan,09-12,Very High
+Nimani,Shahi_Snan,12-15,High
+Nimani,Shahi_Snan,15-18,Very High
+Nimani,Shahi_Snan,18-21,High
+Nimani,Shahi_Snan,21-24,Moderate
+Mumbai Naka,Shahi_Snan,03-06,High
+Mumbai Naka,Shahi_Snan,06-09,Very High
+Mumbai Naka,Shahi_Snan,09-12,Very High
+Mumbai Naka,Shahi_Snan,12-15,High
+Mumbai Naka,Shahi_Snan,15-18,Very High
+Mumbai Naka,Shahi_Snan,18-21,High
+Mumbai Naka,Shahi_Snan,21-24,Moderate
+Gangaapur Road,Shahi_Snan,03-06,Moderate
+Gangaapur Road,Shahi_Snan,06-09,High
+Gangaapur Road,Shahi_Snan,09-12,High
+Gangaapur Road,Shahi_Snan,12-15,High
+Gangaapur Road,Shahi_Snan,15-18,Very High
+Gangaapur Road,Shahi_Snan,18-21,High
+Gangaapur Road,Shahi_Snan,21-24,Moderate
+Ashok Stambh,Shahi_Snan,03-06,High
+Ashok Stambh,Shahi_Snan,06-09,Very High
+Ashok Stambh,Shahi_Snan,09-12,Very High
+Ashok Stambh,Shahi_Snan,12-15,High
+Ashok Stambh,Shahi_Snan,15-18,Very High
+Ashok Stambh,Shahi_Snan,18-21,High
+Ashok Stambh,Shahi_Snan,21-24,Moderate
+Adgaon Naka,Shahi_Snan,03-06,Moderate
+Adgaon Naka,Shahi_Snan,06-09,High
+Adgaon Naka,Shahi_Snan,09-12,High
+Adgaon Naka,Shahi_Snan,12-15,High
+Adgaon Naka,Shahi_Snan,15-18,Very High
+Adgaon Naka,Shahi_Snan,18-21,High
+Adgaon Naka,Shahi_Snan,21-24,Moderate
+CBS,Shahi_Snan,03-06,High
+CBS,Shahi_Snan,06-09,Very High
+CBS,Shahi_Snan,09-12,Very High
+CBS,Shahi_Snan,12-15,High
+CBS,Shahi_Snan,15-18,Very High
+CBS,Shahi_Snan,18-21,High
+CBS,Shahi_Snan,21-24,Moderate
+Trimbakeshwar Road,Shahi_Snan,03-06,Very High
+Trimbakeshwar Road,Shahi_Snan,06-09,Very High
+Trimbakeshwar Road,Shahi_Snan,09-12,Very High
+Trimbakeshwar Road,Shahi_Snan,12-15,Very High
+Trimbakeshwar Road,Shahi_Snan,15-18,Very High
+Trimbakeshwar Road,Shahi_Snan,18-21,Very High
+Trimbakeshwar Road,Shahi_Snan,21-24,High
+Trimbakeshwar,Shahi_Snan,03-06,Very High
+Trimbakeshwar,Shahi_Snan,06-09,Very High
+Trimbakeshwar,Shahi_Snan,09-12,Very High
+Trimbakeshwar,Shahi_Snan,12-15,Very High
+Trimbakeshwar,Shahi_Snan,15-18,Very High
+Trimbakeshwar,Shahi_Snan,18-21,Very High
+Trimbakeshwar,Shahi_Snan,21-24,Very High
+Other,Shahi_Snan,03-06,Moderate
+Other,Shahi_Snan,06-09,High
+Other,Shahi_Snan,09-12,High
+Other,Shahi_Snan,12-15,High
+Other,Shahi_Snan,15-18,Very High
+Other,Shahi_Snan,18-21,High
+Other,Shahi_Snan,21-24,Moderate
+Nasik Road Railway Station,Festival1,03-06,Low
+Nasik Road Railway Station,Festival1,06-09,Moderate
+Nasik Road Railway Station,Festival1,09-12,Moderate
+Nasik Road Railway Station,Festival1,12-15,High
+Nasik Road Railway Station,Festival1,15-18,High
+Nasik Road Railway Station,Festival1,18-21,High
+Nasik Road Railway Station,Festival1,21-24,Moderate
+Dwarka,Festival1,03-06,Low
+Dwarka,Festival1,06-09,Moderate
+Dwarka,Festival1,09-12,Moderate
+Dwarka,Festival1,12-15,High
+Dwarka,Festival1,15-18,High
+Dwarka,Festival1,18-21,High
+Dwarka,Festival1,21-24,Moderate
+Tapovan,Festival1,03-06,Moderate
+Tapovan,Festival1,06-09,High
+Tapovan,Festival1,09-12,High
+Tapovan,Festival1,12-15,High
+Tapovan,Festival1,15-18,High
+Tapovan,Festival1,18-21,High
+Tapovan,Festival1,21-24,Moderate
+Shalimar,Festival1,03-06,Low
+Shalimar,Festival1,06-09,Moderate
+Shalimar,Festival1,09-12,Moderate
+Shalimar,Festival1,12-15,High
+Shalimar,Festival1,15-18,High
+Shalimar,Festival1,18-21,High
+Shalimar,Festival1,21-24,Moderate
+Panchvati,Festival1,03-06,Moderate
+Panchvati,Festival1,06-09,High
+Panchvati,Festival1,09-12,High
+Panchvati,Festival1,12-15,High
+Panchvati,Festival1,15-18,High
+Panchvati,Festival1,18-21,High
+Panchvati,Festival1,21-24,Moderate
+Ravivar,Festival1,03-06,Moderate
+Ravivar,Festival1,06-09,High
+Ravivar,Festival1,09-12,High
+Ravivar,Festival1,12-15,High
+Ravivar,Festival1,15-18,High
+Ravivar,Festival1,18-21,High
+Ravivar,Festival1,21-24,Moderate
+Kalaram Mandir,Festival1,03-06,Moderate
+Kalaram Mandir,Festival1,06-09,High
+Kalaram Mandir,Festival1,09-12,High
+Kalaram Mandir,Festival1,12-15,High
+Kalaram Mandir,Festival1,15-18,High
+Kalaram Mandir,Festival1,18-21,High
+Kalaram Mandir,Festival1,21-24,Moderate
+Nimani,Festival1,03-06,Low
+Nimani,Festival1,06-09,Moderate
+Nimani,Festival1,09-12,Moderate
+Nimani,Festival1,12-15,High
+Nimani,Festival1,15-18,High
+Nimani,Festival1,18-21,High
+Nimani,Festival1,21-24,Moderate
+Mumbai Naka,Festival1,03-06,Low
+Mumbai Naka,Festival1,06-09,Moderate
+Mumbai Naka,Festival1,09-12,Moderate
+Mumbai Naka,Festival1,12-15,High
+Mumbai Naka,Festival1,15-18,High
+Mumbai Naka,Festival1,18-21,High
+Mumbai Naka,Festival1,21-24,Moderate
+Gangaapur Road,Festival1,03-06,Low
+Gangaapur Road,Festival1,06-09,Moderate
+Gangaapur Road,Festival1,09-12,Moderate
+Gangaapur Road,Festival1,12-15,Moderate
+Gangaapur Road,Festival1,15-18,High
+Gangaapur Road,Festival1,18-21,High
+Gangaapur Road,Festival1,21-24,Moderate
+Ashok Stambh,Festival1,03-06,Low
+Ashok Stambh,Festival1,06-09,Moderate
+Ashok Stambh,Festival1,09-12,Moderate
+Ashok Stambh,Festival1,12-15,High
+Ashok Stambh,Festival1,15-18,High
+Ashok Stambh,Festival1,18-21,High
+Ashok Stambh,Festival1,21-24,Moderate
+Adgaon Naka,Festival1,03-06,Low
+Adgaon Naka,Festival1,06-09,Moderate
+Adgaon Naka,Festival1,09-12,Moderate
+Adgaon Naka,Festival1,12-15,Moderate
+Adgaon Naka,Festival1,15-18,High
+Adgaon Naka,Festival1,18-21,High
+Adgaon Naka,Festival1,21-24,Moderate
+CBS,Festival1,03-06,Low
+CBS,Festival1,06-09,Moderate
+CBS,Festival1,09-12,Moderate
+CBS,Festival1,12-15,High
+CBS,Festival1,15-18,High
+CBS,Festival1,18-21,High
+CBS,Festival1,21-24,Moderate
+Trimbakeshwar Road,Festival1,03-06,Moderate
+Trimbakeshwar Road,Festival1,06-09,High
+Trimbakeshwar Road,Festival1,09-12,High
+Trimbakeshwar Road,Festival1,12-15,High
+Trimbakeshwar Road,Festival1,15-18,High
+Trimbakeshwar Road,Festival1,18-21,High
+Trimbakeshwar Road,Festival1,21-24,Moderate
+Trimbakeshwar,Festival1,03-06,Moderate
+Trimbakeshwar,Festival1,06-09,High
+Trimbakeshwar,Festival1,09-12,High
+Trimbakeshwar,Festival1,12-15,High
+Trimbakeshwar,Festival1,15-18,High
+Trimbakeshwar,Festival1,18-21,High
+Trimbakeshwar,Festival1,21-24,Moderate
+Other,Festival1,03-06,Low
+Other,Festival1,06-09,Moderate
+Other,Festival1,09-12,Moderate
+Other,Festival1,12-15,Moderate
+Other,Festival1,15-18,High
+Other,Festival1,18-21,High
+Other,Festival1,21-24,Moderate
+Nasik Road Railway Station,Festival2,03-06,Low
+Nasik Road Railway Station,Festival2,06-09,Moderate
+Nasik Road Railway Station,Festival2,09-12,Moderate
+Nasik Road Railway Station,Festival2,12-15,High
+Nasik Road Railway Station,Festival2,15-18,High
+Nasik Road Railway Station,Festival2,18-21,Moderate
+Nasik Road Railway Station,Festival2,21-24,Low
+Dwarka,Festival2,03-06,Low
+Dwarka,Festival2,06-09,Moderate
+Dwarka,Festival2,09-12,Moderate
+Dwarka,Festival2,12-15,High
+Dwarka,Festival2,15-18,High
+Dwarka,Festival2,18-21,Moderate
+Dwarka,Festival2,21-24,Low
+Tapovan,Festival2,03-06,Moderate
+Tapovan,Festival2,06-09,High
+Tapovan,Festival2,09-12,High
+Tapovan,Festival2,12-15,High
+Tapovan,Festival2,15-18,High
+Tapovan,Festival2,18-21,Moderate
+Tapovan,Festival2,21-24,Moderate
+Shalimar,Festival2,03-06,Low
+Shalimar,Festival2,06-09,Moderate
+Shalimar,Festival2,09-12,Moderate
+Shalimar,Festival2,12-15,High
+Shalimar,Festival2,15-18,High
+Shalimar,Festival2,18-21,Moderate
+Shalimar,Festival2,21-24,Low
+Panchvati,Festival2,03-06,Moderate
+Panchvati,Festival2,06-09,High
+Panchvati,Festival2,09-12,High
+Panchvati,Festival2,12-15,High
+Panchvati,Festival2,15-18,High
+Panchvati,Festival2,18-21,Moderate
+Panchvati,Festival2,21-24,Moderate
+Ravivar,Festival2,03-06,Moderate
+Ravivar,Festival2,06-09,High
+Ravivar,Festival2,09-12,High
+Ravivar,Festival2,12-15,High
+Ravivar,Festival2,15-18,High
+Ravivar,Festival2,18-21,Moderate
+Ravivar,Festival2,21-24,Moderate
+Kalaram Mandir,Festival2,03-06,Moderate
+Kalaram Mandir,Festival2,06-09,High
+Kalaram Mandir,Festival2,09-12,High
+Kalaram Mandir,Festival2,12-15,High
+Kalaram Mandir,Festival2,15-18,High
+Kalaram Mandir,Festival2,18-21,Moderate
+Kalaram Mandir,Festival2,21-24,Moderate
+Nimani,Festival2,03-06,Low
+Nimani,Festival2,06-09,Moderate
+Nimani,Festival2,09-12,Moderate
+Nimani,Festival2,12-15,High
+Nimani,Festival2,15-18,High
+Nimani,Festival2,18-21,Moderate
+Nimani,Festival2,21-24,Low
+Mumbai Naka,Festival2,03-06,Low
+Mumbai Naka,Festival2,06-09,Moderate
+Mumbai Naka,Festival2,09-12,Moderate
+Mumbai Naka,Festival2,12-15,High
+Mumbai Naka,Festival2,15-18,High
+Mumbai Naka,Festival2,18-21,Moderate
+Mumbai Naka,Festival2,21-24,Low
+Gangaapur Road,Festival2,03-06,Low
+Gangaapur Road,Festival2,06-09,Moderate
+Gangaapur Road,Festival2,09-12,Moderate
+Gangaapur Road,Festival2,12-15,Moderate
+Gangaapur Road,Festival2,15-18,High
+Gangaapur Road,Festival2,18-21,Moderate
+Gangaapur Road,Festival2,21-24,Low
+Ashok Stambh,Festival2,03-06,Low
+Ashok Stambh,Festival2,06-09,Moderate
+Ashok Stambh,Festival2,09-12,Moderate
+Ashok Stambh,Festival2,12-15,High
+Ashok Stambh,Festival2,15-18,High
+Ashok Stambh,Festival2,18-21,Moderate
+Ashok Stambh,Festival2,21-24,Low
+Adgaon Naka,Festival2,03-06,Low
+Adgaon Naka,Festival2,06-09,Moderate
+Adgaon Naka,Festival2,09-12,Moderate
+Adgaon Naka,Festival2,12-15,Moderate
+Adgaon Naka,Festival2,15-18,High
+Adgaon Naka,Festival2,18-21,Moderate
+Adgaon Naka,Festival2,21-24,Low
+CBS,Festival2,03-06,Low
+CBS,Festival2,06-09,Moderate
+CBS,Festival2,09-12,Moderate
+CBS,Festival2,12-15,High
+CBS,Festival2,15-18,High
+CBS,Festival2,18-21,Moderate
+CBS,Festival2,21-24,Low
+Trimbakeshwar Road,Festival2,03-06,Moderate
+Trimbakeshwar Road,Festival2,06-09,High
+Trimbakeshwar Road,Festival2,09-12,High
+Trimbakeshwar Road,Festival2,12-15,High
+Trimbakeshwar Road,Festival2,15-18,High
+Trimbakeshwar Road,Festival2,18-21,Moderate
+Trimbakeshwar Road,Festival2,21-24,Moderate
+Trimbakeshwar,Festival2,03-06,Moderate
+Trimbakeshwar,Festival2,06-09,High
+Trimbakeshwar,Festival2,09-12,High
+Trimbakeshwar,Festival2,12-15,High
+Trimbakeshwar,Festival2,15-18,High
+Trimbakeshwar,Festival2,18-21,Moderate
+Trimbakeshwar,Festival2,21-24,Moderate
+Other,Festival2,03-06,Low
+Other,Festival2,06-09,Moderate
+Other,Festival2,09-12,Moderate
+Other,Festival2,12-15,Moderate
+Other,Festival2,15-18,High
+Other,Festival2,18-21,Moderate
+Other,Festival2,21-24,Low
